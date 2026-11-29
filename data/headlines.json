@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-11-28T20:58:32Z",
+  "updated_at": "2026-11-29T02:10:10Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 18
     },
     {
       "source": "Federal Reserve",
@@ -23,12 +24,44 @@
   ],
   "items": [
     {
+      "id": "12a88e784882dc22",
+      "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-11-28T12:00:00Z"
+    },
+    {
+      "id": "3dfab0c340c011c7",
+      "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-11-28T12:00:00Z"
+    },
+    {
       "id": "741fb6ced11a18eb",
       "title": "Global electricity generation more than doubled from 2000 to 2025",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-11-27T14:00:00Z"
+    },
+    {
+      "id": "3e36289d61cab53d",
+      "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-11-27T12:00:00Z"
+    },
+    {
+      "id": "347390c7fab87cf6",
+      "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-11-27T12:00:00Z"
     },
     {
       "id": "adb3a991a870feab",
@@ -226,38 +259,6 @@
       "id": "3db522a7a8e93809",
       "title": "World News in Brief: Vaccine crisis in Yemen, aid for Ukraine, another UNRWA staffer killed",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168871",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-24T12:00:00Z"
-    },
-    {
-      "id": "58b673023dcf1630",
-      "title": "Decades of gains against AIDS could unravel as HIV funding dries up",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168869",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-24T12:00:00Z"
-    },
-    {
-      "id": "14db9f0896734b67",
-      "title": "‘Far too much failure’: UN deputy chief’s final call to end violence against women",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168868",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-24T12:00:00Z"
-    },
-    {
-      "id": "7d8cc547f7c9a021",
-      "title": "Security Council LIVE: Can conflict resolution keep pace as AI and drones reshape war?",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168866",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-24T12:00:00Z"
-    },
-    {
-      "id": "a44f2907ccd9b397",
-      "title": "DR Congo: Concern for trapped Ebola workers as violence against women and girls deepens",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168865",
       "source": "UN News",
       "category": "World",
       "published": "2026-11-24T12:00:00Z"
