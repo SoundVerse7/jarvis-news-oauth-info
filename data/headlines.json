@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-11-29T19:20:18Z",
+  "updated_at": "2026-11-30T01:57:27Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 18
     },
     {
       "source": "Federal Reserve",
@@ -22,6 +23,22 @@
     }
   ],
   "items": [
+    {
+      "id": "34a749946489de2e",
+      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-11-29T12:00:00Z"
+    },
+    {
+      "id": "47c47f1467b865a8",
+      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-11-29T12:00:00Z"
+    },
     {
       "id": "12a88e784882dc22",
       "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
@@ -191,14 +208,6 @@
       "published": "2026-11-25T12:00:00Z"
     },
     {
-      "id": "c47d594f2fe1e10e",
-      "title": "Yemen war: Emergency aid chief calls for access to war-hit communities",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168872",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-25T12:00:00Z"
-    },
-    {
       "id": "ee53adbaa022cb62",
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
@@ -253,14 +262,6 @@
       "source": "Bank of Canada",
       "category": "Economy",
       "published": "2026-11-24T12:25:17Z"
-    },
-    {
-      "id": "3db522a7a8e93809",
-      "title": "World News in Brief: Vaccine crisis in Yemen, aid for Ukraine, another UNRWA staffer killed",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168871",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-24T12:00:00Z"
     },
     {
       "id": "6ffb3b6c56d4e0fb",
