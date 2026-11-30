@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-26T21:05:51Z",
+  "updated_at": "2026-11-30T15:50:09Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "_nubdThzzio",
+      "title": "Will Bad Weather Disrupt Thanksgiving Travel?",
+      "published": "2026-11-30T15:35:38Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "wPZdESAtnkk",
       "title": "Nvidia Stock Up 3% as Earnings Beat Expectations. Neoclouds Surge",
       "published": "2026-11-18T11:37:03Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "mtv9P7bxad4",
-      "title": "Haitians Protest in Support of El Salvador’s Anti-Gang Troop Deployment",
-      "published": "2026-11-18T02:03:48Z",
       "source": "owner_confirmed_public"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T11:43:25Z",
+  "updated_at": "2026-11-30T15:50:09Z",
   "sources": [
     {
       "source": "UN News",
@@ -23,6 +23,38 @@
     }
   ],
   "items": [
+    {
+      "id": "0359a00ad00616cf",
+      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-11-30T12:00:00Z"
+    },
+    {
+      "id": "770d9f2dc9b2a376",
+      "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168898",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-11-30T12:00:00Z"
+    },
+    {
+      "id": "5e12f7285d1f9b91",
+      "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168897",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-11-30T12:00:00Z"
+    },
+    {
+      "id": "87315d45074a1aa2",
+      "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168890",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-11-29T12:00:00Z"
+    },
     {
       "id": "34a749946489de2e",
       "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
@@ -171,38 +203,6 @@
       "id": "33c06c51f461db7f",
       "title": "Türk warns of widening risk of atrocity crimes against Palestinians",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168879",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-25T12:00:00Z"
-    },
-    {
-      "id": "c964e4b3db3ecb1a",
-      "title": "Governments and experts gather in Nairobi to tackle the global housing crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168873",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-25T12:00:00Z"
-    },
-    {
-      "id": "1082f43610c695b8",
-      "title": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168875",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-25T12:00:00Z"
-    },
-    {
-      "id": "8e3c2ec7f7ddac1a",
-      "title": "Gisèle Pelicot’s son: ‘Not being violent is the bare minimum’",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168876",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-25T12:00:00Z"
-    },
-    {
-      "id": "f0e5e9ff176e0945",
-      "title": "Somalia: Famine risk decreases in Baidoa – but millions still going hungry",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168874",
       "source": "UN News",
       "category": "World",
       "published": "2026-11-25T12:00:00Z"
