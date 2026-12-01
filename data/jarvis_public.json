@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T20:49:10Z",
+  "updated_at": "2026-12-01T23:57:09Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "ouqTHrWHJfU",
+      "title": "Record 1.5 Million Displaced in Haiti",
+      "published": "2026-12-01T23:31:36Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "J_vbMoaca4U",
       "title": "Grand Theft Auto 6 Is a Masterpiece, Say Critics",
       "published": "2026-11-19T18:25:28Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "RWzw64vXxG8",
-      "title": "Trump Makes Third Supreme Court Bid to End Venezuelan Migrant Protections",
-      "published": "2026-11-19T17:21:16Z",
       "source": "owner_confirmed_public"
     }
   ]
