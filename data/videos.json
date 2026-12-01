@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:16:49Z",
+  "updated_at": "2026-12-01T20:49:11Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-01T16:16:49Z"
+      "last_success_at": "2026-12-01T20:49:11Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-01T16:16:49Z"
+      "last_success_at": "2026-12-01T20:49:11Z"
     }
   ],
   "owner_confirmed_added": 11,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "zXX4eqc-gLA",
+      "title": "Life-Threatening Storm Set to Pound Southern California",
+      "published": "2026-12-01T20:34:49Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -126,7 +133,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "boqL-jF205I",
       "title": "Colombia: Guterres Urges Renewed Commitment to Landmark Peace Deal",
-      "published": "2026-11-24T15:13:45Z"
+      "published": "2026-11-24T15:13:21Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -182,14 +190,6 @@
       "video_id": "tpXF33d8AVo",
       "title": "4.4-Magnitude Earthquake Rattles Los Angeles Area",
       "published": "2026-11-21T11:59:01Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "zsU-68_CYeo",
-      "title": "Hegseth Wraps Central, South American Trip",
-      "published": "2026-11-21T11:00:29Z",
       "source": "owner_confirmed_public"
     },
     {
