@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T23:22:35Z",
+  "updated_at": "2026-12-01T16:16:48Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "YW_gKzUueXw",
+      "title": "Board of Peace Officials Are Briefing Trump and UN on Gaza Developments",
+      "published": "2026-12-01T16:10:58Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "y7cxm4E_mq0",
       "title": "South Florida Hit with Over 15 Inches of Rain",
       "published": "2026-11-19T14:41:57Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "a9ZJZotQhZg",
-      "title": "Anthropic Raises $81.3Bn in Biggest IPO of All-Time",
-      "published": "2026-11-19T13:06:30Z",
       "source": "owner_confirmed_public"
     }
   ]

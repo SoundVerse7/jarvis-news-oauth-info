@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T02:20:23Z",
+  "updated_at": "2026-12-01T16:16:49Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,31 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-01T02:20:23Z"
+      "last_success_at": "2026-12-01T16:16:49Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-01T02:20:23Z"
+      "last_success_at": "2026-12-01T16:16:49Z"
     }
   ],
   "owner_confirmed_added": 11,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "YW_gKzUueXw",
+      "title": "Board of Peace Officials Are Briefing Trump and UN on Gaza Developments",
+      "published": "2026-12-01T16:10:56Z"
+    },
+    {
+      "channel": "original",
+      "channel_name": "PUBLIC MIND REPORT",
+      "video_id": "hxCwfPmhdSI",
+      "title": "ICE Immigration, Trump & War — When Did We Stop Being Human?",
+      "published": "2026-12-01T11:00:06Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -119,7 +133,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "oJ8TYhIXj7E",
       "title": "US Seeks Answers on Nvidia’s Sale of Chips to China, Bessent Says",
-      "published": "2026-11-24T11:19:58Z"
+      "published": "2026-11-24T11:19:41Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -175,14 +190,6 @@
       "video_id": "zsU-68_CYeo",
       "title": "Hegseth Wraps Central, South American Trip",
       "published": "2026-11-21T11:00:29Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "qeymbjd3v78",
-      "title": "Naval Logistics Command Delivers Critical Care Worldwide",
-      "published": "2026-11-21T00:12:39Z",
       "source": "owner_confirmed_public"
     },
     {
@@ -254,13 +261,6 @@
       "video_id": "K-ctY3X7rKk",
       "title": "Why Did $154 BILLION Rush Into Cash in Just ONE Week?",
       "published": "2026-10-16T20:00:35Z"
-    },
-    {
-      "channel": "original",
-      "channel_name": "PUBLIC MIND REPORT",
-      "video_id": "dWWcMtcSnXQ",
-      "title": "Why Is Smart Money Suddenly Running to Cash?",
-      "published": "2026-10-16T16:00:36Z"
     }
   ]
 }
