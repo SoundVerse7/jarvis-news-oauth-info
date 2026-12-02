@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:57:10Z",
+  "updated_at": "2026-12-02T16:53:55Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,45 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-01T23:57:10Z"
+      "last_success_at": "2026-12-02T16:53:55Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-01T23:57:10Z"
+      "last_success_at": "2026-12-02T16:53:55Z"
     }
   ],
-  "owner_confirmed_added": 11,
+  "owner_confirmed_added": 13,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "1z17dLzrA18",
+      "title": "Trump Says He and Eisenkot ‘on Same Wavelength’",
+      "published": "2026-12-02T16:42:25Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "KUR45WIM4os",
+      "title": "Los Angeles Residents Receive Evacuation Warnings Ahead of US Winter Storm",
+      "published": "2026-12-02T12:39:45Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "lXQ0o4GYxNY",
+      "title": "Pedro Sanchez Quits as Spain’s Socialist Party Leader",
+      "published": "2026-12-02T12:39:40Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "9nq3WDW7Sss",
+      "title": "Trump Says Turkiye Will Give Up Russian Defence Systems and Get F-35S",
+      "published": "2026-12-02T12:39:31Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -105,28 +133,24 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "-d8xMyWxxKw",
       "title": "Trump Administration Deported US Citizen to Mexico, DOJ Admits in Court",
-      "published": "2026-11-26T01:37:15Z"
+      "published": "2026-11-26T01:37:18Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "erpCuyQ7vi8",
       "title": "Why Is the US Army Detonating Lead-Rich Explosives in Iowa?",
-      "published": "2026-11-25T21:14:44Z"
+      "published": "2026-11-25T21:14:47Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "dP4WHBODMis",
       "title": "Kilmar Abrego Garcia Leaving U.S. for Europe, Sources Say",
-      "published": "2026-11-25T11:47:13Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "1TvNX2IoFPw",
-      "title": "Concern for Trapped Ebola Workers",
-      "published": "2026-11-25T09:55:35Z"
+      "published": "2026-11-25T12:13:36Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -166,30 +190,6 @@
       "video_id": "OroVmGYWCJw",
       "title": "Ukraine Claims Drone Strikes on Russian Ships Off Libya: What Do We Know?",
       "published": "2026-11-23T14:16:06Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "02QbkBYUYoE",
-      "title": "Israeli Settlers Attack Multiple Palestinian Villages as Pogroms Surge",
-      "published": "2026-11-23T11:15:14Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "N791xJk5Y_M",
-      "title": "US Intelligence Chief Says Trump’s ‘Friend’ Label for Putin Is ‘Entirely Appropriate’",
-      "published": "2026-11-22T23:06:45Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "2gaFjI9-qeU",
-      "title": "Poland Condemns Russian ‘Provocation’ After Airspace Violations",
-      "published": "2026-11-22T11:06:49Z",
       "source": "owner_confirmed_public"
     },
     {

@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-01T23:57:09Z",
+  "updated_at": "2026-12-02T16:53:52Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 18
     },
     {
       "source": "Federal Reserve",
@@ -23,6 +24,30 @@
   ],
   "items": [
     {
+      "id": "9c2c71cbe292d46b",
+      "title": "Nevada relies on neighboring states for its transport fuels",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+      "source": "U.S. EIA",
+      "category": "Energy",
+      "published": "2026-12-02T14:00:00Z"
+    },
+    {
+      "id": "12b63197311348b1",
+      "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-02T12:00:00Z"
+    },
+    {
+      "id": "6d458a32bad92bd1",
+      "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168915",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-02T12:00:00Z"
+    },
+    {
       "id": "bfb1b3e16a199eee",
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant paym",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
@@ -37,6 +62,22 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-01T14:00:00Z"
+    },
+    {
+      "id": "c56673efae605319",
+      "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168913",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-01T12:00:00Z"
+    },
+    {
+      "id": "47b0838a51ad4460",
+      "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168914",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-01T12:00:00Z"
     },
     {
       "id": "f9376cb9da232bc4",
@@ -149,38 +190,6 @@
       "source": "UN News",
       "category": "World",
       "published": "2026-11-29T12:00:00Z"
-    },
-    {
-      "id": "34a749946489de2e",
-      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-29T12:00:00Z"
-    },
-    {
-      "id": "47c47f1467b865a8",
-      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-29T12:00:00Z"
-    },
-    {
-      "id": "12a88e784882dc22",
-      "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-28T12:00:00Z"
-    },
-    {
-      "id": "3dfab0c340c011c7",
-      "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-28T12:00:00Z"
     },
     {
       "id": "741fb6ced11a18eb",
@@ -317,14 +326,6 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-11-19T14:00:00Z"
-    },
-    {
-      "id": "a4c390e9c48b4825",
-      "title": "U.S. natural gas inventories end injection season above normal levels",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
-      "source": "U.S. EIA",
-      "category": "Energy",
-      "published": "2026-11-18T14:00:00Z"
     }
   ]
 }

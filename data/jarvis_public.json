@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T23:57:09Z",
+  "updated_at": "2026-12-02T16:53:52Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "1z17dLzrA18",
+      "title": "Trump Says He and Eisenkot ‘on Same Wavelength’",
+      "published": "2026-12-02T16:42:28Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "1Zb_6q1Yl5Q",
       "title": "Musk, Nvidia Workers Call for Huang Return at Nvidia in Petition",
       "published": "2026-11-19T19:25:05Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "J_vbMoaca4U",
-      "title": "Grand Theft Auto 6 Is a Masterpiece, Say Critics",
-      "published": "2026-11-19T18:25:28Z",
       "source": "owner_confirmed_public"
     }
   ]
