@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T17:28:36Z",
+  "updated_at": "2026-12-02T19:39:34Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-02T17:28:36Z"
+      "last_success_at": "2026-12-02T19:39:34Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-02T17:28:36Z"
+      "last_success_at": "2026-12-02T19:39:34Z"
     }
   ],
   "owner_confirmed_added": 13,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "f5S1pEyDtxg",
+      "title": "Baaja Permitting Bill Speeds Towards Trump's Desk",
+      "published": "2026-12-02T19:39:08Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -119,7 +126,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "ShWpge5pX8E",
       "title": "Duran Duran Guitarist Andy Taylor Dies at 65",
-      "published": "2026-11-26T18:00:07Z"
+      "published": "2026-11-26T18:00:09Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "original",
@@ -182,14 +190,6 @@
       "video_id": "wCEAIumXzB4",
       "title": "Florida National Guard Help Protect Hospital",
       "published": "2026-11-23T23:19:27Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "OroVmGYWCJw",
-      "title": "Ukraine Claims Drone Strikes on Russian Ships Off Libya: What Do We Know?",
-      "published": "2026-11-23T14:16:06Z",
       "source": "owner_confirmed_public"
     },
     {

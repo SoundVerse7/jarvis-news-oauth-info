@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T16:53:52Z",
+  "updated_at": "2026-12-02T19:39:32Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "f5S1pEyDtxg",
+      "title": "Baaja Permitting Bill Speeds Towards Trump's Desk",
+      "published": "2026-12-02T19:39:11Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "DhdHoe5Xn-4",
       "title": "Elon Musk Says Record Spending on US Midterms Was 'Pretty Foolish'",
       "published": "2026-11-19T22:27:36Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "1Zb_6q1Yl5Q",
-      "title": "Musk, Nvidia Workers Call for Huang Return at Nvidia in Petition",
-      "published": "2026-11-19T19:25:05Z",
       "source": "owner_confirmed_public"
     }
   ]
