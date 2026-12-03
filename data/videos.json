@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T19:33:04Z",
+  "updated_at": "2026-12-03T20:23:17Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-03T19:33:04Z"
+      "last_success_at": "2026-12-03T20:23:17Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-03T19:33:04Z"
+      "last_success_at": "2026-12-03T20:23:17Z"
     }
   ],
   "owner_confirmed_added": 14,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "1a82qor0IqM",
+      "title": "Rubio Meets NATO Ministers Amid Deepening Divisions",
+      "published": "2026-12-03T20:04:56Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -119,7 +126,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "KRaAQOTTq-8",
       "title": "France Beat Sout Africa to Win Rugby’s Inaugural Nations Championship",
-      "published": "2026-11-30T23:07:58Z"
+      "published": "2026-11-30T23:08:02Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -182,14 +190,6 @@
       "video_id": "dP4WHBODMis",
       "title": "Kilmar Abrego Garcia Leaving U.S. for Europe, Sources Say",
       "published": "2026-11-25T12:13:36Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "fiKAP8kpSHY",
-      "title": "China Walks ‘Thin Line’ in Push to Prevent Another Horn of Africa War",
-      "published": "2026-11-24T23:21:24Z",
       "source": "owner_confirmed_public"
     },
     {
