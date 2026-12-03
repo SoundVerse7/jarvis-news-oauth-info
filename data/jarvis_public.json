@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T02:02:07Z",
+  "updated_at": "2026-12-03T16:58:42Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "04inXtjk_Lc",
+      "title": "Billionaire Investor Warren Buffett Dies at 96",
+      "published": "2026-12-03T16:51:26Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "liWm8QXnXbs",
       "title": "Middle East Crisis Poses 'Largest Threat' to Energy Security in History, Warns IEA",
       "published": "2026-11-20T11:07:23Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "XpjHDFjmt5I",
-      "title": "DOJ Moves to Dismiss Lawsuit Over Alaska Senate Race",
-      "published": "2026-11-20T04:16:47Z",
       "source": "owner_confirmed_public"
     }
   ]

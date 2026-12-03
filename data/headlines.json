@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:02:07Z",
+  "updated_at": "2026-12-03T16:58:42Z",
   "sources": [
     {
       "source": "UN News",
@@ -8,12 +8,12 @@
     },
     {
       "source": "Federal Reserve",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 6
     },
     {
       "source": "Bank of Canada",
-      "status": "ok",
-      "recent_headlines": 10
+      "status": "unavailable"
     },
     {
       "source": "U.S. EIA",
@@ -23,6 +23,46 @@
   ],
   "items": [
     {
+      "id": "b5b0bde95d64d312",
+      "title": "Natural gas generation set summer record as renewables gained market share",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "source": "U.S. EIA",
+      "category": "Energy",
+      "published": "2026-12-03T14:00:00Z"
+    },
+    {
+      "id": "6d2f0e37165d46e2",
+      "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168924",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-03T12:00:00Z"
+    },
+    {
+      "id": "2f6539e997ca758d",
+      "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-03T12:00:00Z"
+    },
+    {
+      "id": "28be265c6973fd89",
+      "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-03T12:00:00Z"
+    },
+    {
+      "id": "8669971fda86d91c",
+      "title": "New plan centres persons with disabilities at heart of aid response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-03T12:00:00Z"
+    },
+    {
       "id": "9c2c71cbe292d46b",
       "title": "Nevada relies on neighboring states for its transport fuels",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
@@ -31,8 +71,24 @@
       "published": "2026-12-02T14:00:00Z"
     },
     {
+      "id": "9e3dd3a9a487a57b",
+      "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168912",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-02T12:00:00Z"
+    },
+    {
+      "id": "357d50f73c26350b",
+      "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168920",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-02T12:00:00Z"
+    },
+    {
       "id": "0805cc0f816ae4c1",
-      "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+      "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
       "source": "UN News",
       "category": "World",
@@ -143,54 +199,6 @@
       "published": "2026-11-30T14:00:00Z"
     },
     {
-      "id": "a0f901daebf811d4",
-      "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-30T12:00:00Z"
-    },
-    {
-      "id": "6d3dc5bffe15cd2c",
-      "title": "Access is key to ending AIDS, UN warns, in call to action",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168904",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-30T12:00:00Z"
-    },
-    {
-      "id": "d17ff6b2d0f0c5d3",
-      "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-30T12:00:00Z"
-    },
-    {
-      "id": "b32300c307efc4b0",
-      "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168900",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-30T12:00:00Z"
-    },
-    {
-      "id": "0359a00ad00616cf",
-      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-30T12:00:00Z"
-    },
-    {
-      "id": "770d9f2dc9b2a376",
-      "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168898",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-11-30T12:00:00Z"
-    },
-    {
       "id": "741fb6ced11a18eb",
       "title": "Global electricity generation more than doubled from 2000 to 2025",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
@@ -199,28 +207,20 @@
       "published": "2026-11-27T14:00:00Z"
     },
     {
-      "id": "4b2131687b589576",
-      "title": "Bank of Canada announces 2026-27 scholarship recipients",
-      "url": "https://www.bankofcanada.ca/2026/11/bank-of-canada-announces-2026-27-scholarship-recipients/",
-      "source": "Bank of Canada",
+      "id": "657383e9620afc1b",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "source": "Federal Reserve",
       "category": "Economy",
-      "published": "2026-11-26T10:00:15Z"
+      "published": "2026-11-25T20:00:00Z"
     },
     {
-      "id": "05c8c141b2194881",
-      "title": "Three New Asset Classes Added as General Collateral Baskets Further Developing Canada’s Repo Market",
-      "url": "https://www.bankofcanada.ca/2026/11/three-new-asset-classes-added-as-general-collateral-baskets-further-developing-canadas-repo-market/",
-      "source": "Bank of Canada",
+      "id": "ebcc18ee02d95aa3",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "source": "Federal Reserve",
       "category": "Economy",
-      "published": "2026-11-25T14:00:26Z"
-    },
-    {
-      "id": "486a7ed5da8d213e",
-      "title": "CIMPA publishes two best practices documents to promote the well-functioning of the Canadian securities and financing markets",
-      "url": "https://www.bankofcanada.ca/2026/11/cimpa-publishes-two-best-practices-documents-to-promote-the-well-functioning-of-the-canadian-securities-and-financing-markets/",
-      "source": "Bank of Canada",
-      "category": "Economy",
-      "published": "2026-11-25T14:00:06Z"
+      "published": "2026-11-25T20:00:00Z"
     },
     {
       "id": "41ee440d15205b02",
@@ -231,60 +231,28 @@
       "published": "2026-11-25T14:00:00Z"
     },
     {
-      "id": "b4b2d916ff2bf51a",
-      "title": "Bank of Canada Media Interview – The Logic",
-      "url": "https://www.bankofcanada.ca/2026/11/bank-of-canada-media-interview-the-logic/",
-      "source": "Bank of Canada",
+      "id": "ee53adbaa022cb62",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "source": "Federal Reserve",
       "category": "Economy",
-      "published": "2026-11-24T15:00:24Z"
+      "published": "2026-11-24T19:00:00Z"
     },
     {
-      "id": "d516bbac4ff99f2f",
-      "title": "Media Availability: Economic Club of Canada",
-      "url": "https://www.bankofcanada.ca/multimedia/media-availability-economic-club-of-canada/",
-      "source": "Bank of Canada",
+      "id": "6ffb3b6c56d4e0fb",
+      "title": "Federal Reserve announces College Fed Challenge winners",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+      "source": "Federal Reserve",
       "category": "Economy",
-      "published": "2026-11-24T14:00:14Z"
+      "published": "2026-11-20T21:15:00Z"
     },
     {
-      "id": "04c4c16afb684d20",
-      "title": "Speech by Tiff Macklem, Governor of the Bank of Canada",
-      "url": "https://www.bankofcanada.ca/2026/11/speech-tiff-macklem-governor-bank-canada-2026-11-24/",
-      "source": "Bank of Canada",
+      "id": "4b9813abbbbcba46",
+      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+      "source": "Federal Reserve",
       "category": "Economy",
-      "published": "2026-11-24T12:40:55Z"
-    },
-    {
-      "id": "9ace8ef39c54844b",
-      "title": "Speech: Economic Club of Canada",
-      "url": "https://www.bankofcanada.ca/multimedia/speech-economic-club-of-canada-2026-11-24/",
-      "source": "Bank of Canada",
-      "category": "Economy",
-      "published": "2026-11-24T12:40:26Z"
-    },
-    {
-      "id": "914ff464f39a3a4f",
-      "title": "Canada’s monetary policy framework: A trusted anchor in uncertain waters",
-      "url": "https://www.bankofcanada.ca/2026/11/canadas-monetary-policy-framework-a-trusted-anchor-in-uncertain-waters/",
-      "source": "Bank of Canada",
-      "category": "Economy",
-      "published": "2026-11-24T12:35:21Z"
-    },
-    {
-      "id": "724ce0beb1c0b19b",
-      "title": "Keeping inflation low and stable in an uncertain world",
-      "url": "https://www.bankofcanada.ca/2026/11/keeping-inflation-low-and-stable-in-an-uncertain-world/",
-      "source": "Bank of Canada",
-      "category": "Economy",
-      "published": "2026-11-24T12:25:17Z"
-    },
-    {
-      "id": "7dd88225b4ad6945",
-      "title": "Oil flows through Middle East chokepoints increased in the third quarter",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=",
-      "source": "U.S. EIA",
-      "category": "Energy",
-      "published": "2026-11-19T14:00:00Z"
+      "published": "2026-11-20T15:00:00Z"
     }
   ]
 }
