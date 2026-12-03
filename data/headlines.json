@@ -1,10 +1,9 @@
 {
-  "updated_at": "2026-12-03T16:58:42Z",
+  "updated_at": "2026-12-03T19:33:04Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "ok",
-      "recent_headlines": 18
+      "status": "unavailable"
     },
     {
       "source": "Federal Reserve",
