@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T19:39:32Z",
+  "updated_at": "2026-12-03T02:02:07Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "UWMV_6dv6Xw",
+      "title": "Southern California Braces for Flash Flooding, Mudslides",
+      "published": "2026-12-03T02:00:57Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "XpjHDFjmt5I",
       "title": "DOJ Moves to Dismiss Lawsuit Over Alaska Senate Race",
       "published": "2026-11-20T04:16:47Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "DhdHoe5Xn-4",
-      "title": "Elon Musk Says Record Spending on US Midterms Was 'Pretty Foolish'",
-      "published": "2026-11-19T22:27:36Z",
       "source": "owner_confirmed_public"
     }
   ]
