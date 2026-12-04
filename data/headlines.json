@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-04T01:49:38Z",
+  "updated_at": "2026-12-04T10:16:55Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 18
     },
     {
       "source": "Federal Reserve",
@@ -28,6 +29,22 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-03T14:00:00Z"
+    },
+    {
+      "id": "c407694386756bfe",
+      "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168929",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-03T12:00:00Z"
+    },
+    {
+      "id": "da009c8d7696511a",
+      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-03T12:00:00Z"
     },
     {
       "id": "6d2f0e37165d46e2",
@@ -161,22 +178,6 @@
       "id": "f193049e3b9a95a1",
       "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168908",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-01T12:00:00Z"
-    },
-    {
-      "id": "f1550c732cec8fe5",
-      "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-01T12:00:00Z"
-    },
-    {
-      "id": "9121d4275cecf6c5",
-      "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168906",
       "source": "UN News",
       "category": "World",
       "published": "2026-12-01T12:00:00Z"
