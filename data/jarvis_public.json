@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T01:49:38Z",
+  "updated_at": "2026-12-04T17:48:22Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "f8gp_jpgPCo",
+      "title": "Rubio Warns Russia War Could Spread Beyond Ukraine",
+      "published": "2026-12-04T17:32:48Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "GCR7bS3Z81E",
       "title": "Anthropic Stock Soars Over 20% in Nasdaq Debut",
       "published": "2026-11-20T19:46:26Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "bdoFeDZTnHQ",
-      "title": "Nvidia Sees Strong Growth in First Earnings Report Without Huang",
-      "published": "2026-11-20T16:05:16Z",
       "source": "owner_confirmed_public"
     }
   ]
