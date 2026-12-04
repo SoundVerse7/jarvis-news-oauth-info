@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:14:46Z",
+  "updated_at": "2026-12-04T21:32:04Z",
   "sources": [
     {
       "source": "UN News",
@@ -22,6 +22,14 @@
     }
   ],
   "items": [
+    {
+      "id": "f2cef3cdd1efe5a0",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "source": "Federal Reserve",
+      "category": "Economy",
+      "published": "2026-12-04T21:30:00Z"
+    },
     {
       "id": "d5b46fb6c7b531a7",
       "title": "Gaza: Suspected meningitis cases quadruple",
@@ -207,17 +215,17 @@
       "published": "2026-11-27T14:00:00Z"
     },
     {
-      "id": "657383e9620afc1b",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "id": "ebcc18ee02d95aa3",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "source": "Federal Reserve",
       "category": "Economy",
       "published": "2026-11-25T20:00:00Z"
     },
     {
-      "id": "ebcc18ee02d95aa3",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "id": "657383e9620afc1b",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "source": "Federal Reserve",
       "category": "Economy",
       "published": "2026-11-25T20:00:00Z"
@@ -237,14 +245,6 @@
       "source": "Federal Reserve",
       "category": "Economy",
       "published": "2026-11-24T19:00:00Z"
-    },
-    {
-      "id": "6ffb3b6c56d4e0fb",
-      "title": "Federal Reserve announces College Fed Challenge winners",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-      "source": "Federal Reserve",
-      "category": "Economy",
-      "published": "2026-11-20T21:15:00Z"
     }
   ]
 }

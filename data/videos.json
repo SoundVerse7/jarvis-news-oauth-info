@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:14:47Z",
+  "updated_at": "2026-12-04T21:32:05Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-04T19:14:47Z"
+      "last_success_at": "2026-12-04T21:32:05Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-04T19:14:47Z"
+      "last_success_at": "2026-12-04T21:32:05Z"
     }
   ],
-  "owner_confirmed_added": 15,
+  "owner_confirmed_added": 14,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "JrtFrwM_hvY",
+      "title": "Thousands of Families Battle Floodwaters",
+      "published": "2026-12-04T20:51:23Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -113,13 +120,6 @@
       "video_id": "lXQ0o4GYxNY",
       "title": "Pedro Sanchez Quits as Spain’s Socialist Party Leader",
       "published": "2026-12-02T12:39:40Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "9nq3WDW7Sss",
-      "title": "Trump Says Turkiye Will Give Up Russian Defence Systems and Get F-35S",
-      "published": "2026-12-02T12:39:31Z"
     },
     {
       "channel": "news",

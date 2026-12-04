@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T17:48:22Z",
+  "updated_at": "2026-12-04T21:32:04Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "JrtFrwM_hvY",
+      "title": "Thousands of Families Battle Floodwaters",
+      "published": "2026-12-04T20:51:26Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "qeymbjd3v78",
       "title": "Naval Logistics Command Delivers Critical Care Worldwide",
       "published": "2026-11-21T00:12:39Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "GCR7bS3Z81E",
-      "title": "Anthropic Stock Soars Over 20% in Nasdaq Debut",
-      "published": "2026-11-20T19:46:26Z",
       "source": "owner_confirmed_public"
     }
   ]
