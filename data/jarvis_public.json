@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T20:23:16Z",
+  "updated_at": "2026-12-04T01:49:38Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "jRq9-Uq8NlY",
+      "title": "Bernie Sanders Calls AI a National Emergency, Urges Bold Action",
+      "published": "2026-12-04T01:39:08Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "bdoFeDZTnHQ",
       "title": "Nvidia Sees Strong Growth in First Earnings Report Without Huang",
       "published": "2026-11-20T16:05:16Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "8oY2z1c8UVA",
-      "title": "Giant Christmas Tree Lifted Into Place Beside St Peter's Basilica",
-      "published": "2026-11-20T12:15:02Z",
       "source": "owner_confirmed_public"
     }
   ]
