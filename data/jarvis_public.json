@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T13:05:55Z",
+  "updated_at": "2026-12-05T20:21:16Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "pOTByLpxZtQ",
+      "title": "Trump Names Mike Waltz as White House Press Secretary",
+      "published": "2026-12-05T20:20:02Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "tpXF33d8AVo",
       "title": "4.4-Magnitude Earthquake Rattles Los Angeles Area",
       "published": "2026-11-21T11:59:01Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "zsU-68_CYeo",
-      "title": "Hegseth Wraps Central, South American Trip",
-      "published": "2026-11-21T11:00:29Z",
       "source": "owner_confirmed_public"
     }
   ]

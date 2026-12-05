@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:20:03Z",
+  "updated_at": "2026-12-05T20:21:17Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-05T19:20:03Z"
+      "last_success_at": "2026-12-05T20:21:17Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-05T19:20:03Z"
+      "last_success_at": "2026-12-05T20:21:17Z"
     }
   ],
   "owner_confirmed_added": 14,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "pOTByLpxZtQ",
+      "title": "Trump Names Mike Waltz as White House Press Secretary",
+      "published": "2026-12-05T20:19:59Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -119,7 +126,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "f5S1pEyDtxg",
       "title": "Baaja Permitting Bill Speeds Towards Trump's Desk",
-      "published": "2026-12-02T19:39:08Z"
+      "published": "2026-12-02T19:39:11Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -175,14 +183,6 @@
       "video_id": "_nubdThzzio",
       "title": "Will Bad Weather Disrupt Thanksgiving Travel?",
       "published": "2026-11-30T15:35:38Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "EaPqXBlUnMs",
-      "title": "Explosion Rocks Bangkok Oil Depot",
-      "published": "2026-11-26T20:57:26Z",
       "source": "owner_confirmed_public"
     },
     {
