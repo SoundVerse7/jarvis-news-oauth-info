@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:54:02Z",
+  "updated_at": "2026-12-05T10:50:03Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,31 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-05T01:54:02Z"
+      "last_success_at": "2026-12-05T10:50:03Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-05T01:54:02Z"
+      "last_success_at": "2026-12-05T10:50:03Z"
     }
   ],
   "owner_confirmed_added": 14,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "7Bjk83aveIQ",
+      "title": "Why Are Democrats Seeking to Block Trump’s Nuclear Deal with Saudi Arabia?",
+      "published": "2026-12-05T05:59:21Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "Rw4IhxRQGY8",
+      "title": "Putin Set to Skip Trump-Hosted G20 Summit in Florida",
+      "published": "2026-12-05T05:59:06Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -106,20 +120,6 @@
       "video_id": "1z17dLzrA18",
       "title": "Trump Says He and Eisenkot ‘on Same Wavelength’",
       "published": "2026-12-02T16:42:25Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "KUR45WIM4os",
-      "title": "Los Angeles Residents Receive Evacuation Warnings Ahead of US Winter Storm",
-      "published": "2026-12-02T12:39:45Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "lXQ0o4GYxNY",
-      "title": "Pedro Sanchez Quits as Spain’s Socialist Party Leader",
-      "published": "2026-12-02T12:39:40Z"
     },
     {
       "channel": "news",
