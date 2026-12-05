@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T10:50:03Z",
+  "updated_at": "2026-12-05T13:05:55Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-05T10:50:03Z"
+      "last_success_at": "2026-12-05T13:05:55Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-05T10:50:03Z"
+      "last_success_at": "2026-12-05T13:05:55Z"
     }
   ],
   "owner_confirmed_added": 14,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "k-blog1TqLg",
+      "title": "Watch Live: Trump Defends His Foreign Policy Legacy at Reagan National Defense Forum",
+      "published": "2026-12-05T12:58:31Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -119,7 +126,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "1z17dLzrA18",
       "title": "Trump Says He and Eisenkot ‘on Same Wavelength’",
-      "published": "2026-12-02T16:42:25Z"
+      "published": "2026-12-02T16:42:28Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -175,14 +183,6 @@
       "video_id": "EaPqXBlUnMs",
       "title": "Explosion Rocks Bangkok Oil Depot",
       "published": "2026-11-26T20:57:26Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "ShWpge5pX8E",
-      "title": "Duran Duran Guitarist Andy Taylor Dies at 65",
-      "published": "2026-11-26T18:00:09Z",
       "source": "owner_confirmed_public"
     },
     {

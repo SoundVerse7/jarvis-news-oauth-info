@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T21:32:04Z",
+  "updated_at": "2026-12-05T13:05:55Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "k-blog1TqLg",
+      "title": "Watch Live: Trump Defends His Foreign Policy Legacy at Reagan National Defense Forum",
+      "published": "2026-12-05T12:58:33Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "zsU-68_CYeo",
       "title": "Hegseth Wraps Central, South American Trip",
       "published": "2026-11-21T11:00:29Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "qeymbjd3v78",
-      "title": "Naval Logistics Command Delivers Critical Care Worldwide",
-      "published": "2026-11-21T00:12:39Z",
       "source": "owner_confirmed_public"
     }
   ]

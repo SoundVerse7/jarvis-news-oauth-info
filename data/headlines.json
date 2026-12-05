@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-05T10:50:02Z",
+  "updated_at": "2026-12-05T13:05:55Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 18
     },
     {
       "source": "Federal Reserve",
@@ -28,6 +29,14 @@
       "source": "Federal Reserve",
       "category": "Economy",
       "published": "2026-12-04T21:30:00Z"
+    },
+    {
+      "id": "7c3c5ede1684bc66",
+      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-04T12:00:00Z"
     },
     {
       "id": "d5b46fb6c7b531a7",
@@ -161,14 +170,6 @@
       "id": "12b63197311348b1",
       "title": "New West Africa sea tragedy believed to leave more than 100 dead",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-02T12:00:00Z"
-    },
-    {
-      "id": "6d458a32bad92bd1",
-      "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168915",
       "source": "UN News",
       "category": "World",
       "published": "2026-12-02T12:00:00Z"
