@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T20:21:16Z",
+  "updated_at": "2026-12-06T13:21:02Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "Gv_LofRFylk",
+      "title": "Luigi Mangione's Defense Argues for Sentence No More Than 25 Years",
+      "published": "2026-12-06T12:46:33Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "2gaFjI9-qeU",
       "title": "Poland Condemns Russian ‘Provocation’ After Airspace Violations",
       "published": "2026-11-22T11:06:49Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "tpXF33d8AVo",
-      "title": "4.4-Magnitude Earthquake Rattles Los Angeles Area",
-      "published": "2026-11-21T11:59:01Z",
       "source": "owner_confirmed_public"
     }
   ]
