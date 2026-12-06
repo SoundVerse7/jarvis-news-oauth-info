@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T13:21:02Z",
+  "updated_at": "2026-12-06T15:45:58Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "Ti4njdWm4Wg",
+      "title": "Trump Renames California Forest After John Wayne",
+      "published": "2026-12-06T15:35:54Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "N791xJk5Y_M",
       "title": "US Intelligence Chief Says Trump’s ‘Friend’ Label for Putin Is ‘Entirely Appropriate’",
       "published": "2026-11-22T23:06:45Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "2gaFjI9-qeU",
-      "title": "Poland Condemns Russian ‘Provocation’ After Airspace Violations",
-      "published": "2026-11-22T11:06:49Z",
       "source": "owner_confirmed_public"
     }
   ]
