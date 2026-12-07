@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T15:42:44Z",
+  "updated_at": "2026-12-07T21:58:28Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "sZM7q_5caY8",
+      "title": "ONE OF LAST WW2 NAVAJO CODE TALKERS DIES",
+      "published": "2026-12-07T21:44:27Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "wCEAIumXzB4",
       "title": "Florida National Guard Help Protect Hospital",
       "published": "2026-11-23T23:19:27Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "OroVmGYWCJw",
-      "title": "Ukraine Claims Drone Strikes on Russian Ships Off Libya: What Do We Know?",
-      "published": "2026-11-23T14:16:06Z",
       "source": "owner_confirmed_public"
     }
   ]
