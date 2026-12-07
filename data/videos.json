@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:41:05Z",
+  "updated_at": "2026-12-07T12:55:59Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-07T11:41:05Z"
+      "last_success_at": "2026-12-07T12:55:59Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-07T11:41:05Z"
+      "last_success_at": "2026-12-07T12:55:59Z"
     }
   ],
   "owner_confirmed_added": 14,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "yut9SC7IxBo",
+      "title": "US Military Attacks LPG Tanker in Gulf of Oman",
+      "published": "2026-12-07T12:37:34Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -112,7 +119,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "1a82qor0IqM",
       "title": "Rubio Meets NATO Ministers Amid Deepening Divisions",
-      "published": "2026-12-03T20:04:56Z"
+      "published": "2026-12-03T20:04:59Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -175,14 +183,6 @@
       "video_id": "YW_gKzUueXw",
       "title": "Board of Peace Officials Are Briefing Trump and UN on Gaza Developments",
       "published": "2026-12-01T16:10:58Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "KRaAQOTTq-8",
-      "title": "France Beat Sout Africa to Win Rugby’s Inaugural Nations Championship",
-      "published": "2026-11-30T23:08:02Z",
       "source": "owner_confirmed_public"
     },
     {

@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-07T11:41:03Z",
+  "updated_at": "2026-12-07T12:55:58Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 18
     },
     {
       "source": "Federal Reserve",
@@ -21,6 +22,38 @@
     }
   ],
   "items": [
+    {
+      "id": "8c24fdf2ca990f1f",
+      "title": "Humanitarians seek $37 billion for aid operations in 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168943",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-07T12:00:00Z"
+    },
+    {
+      "id": "cec12e0e8049c5d1",
+      "title": "Malawi: From surviving child marriage to running a business",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168939",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-06T12:00:00Z"
+    },
+    {
+      "id": "04f994ef07f07aa3",
+      "title": "When harmony crosses borders",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168942",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-06T12:00:00Z"
+    },
+    {
+      "id": "b55a68814c7f21a9",
+      "title": "Deadly fighting derails Ebola response in DR Congo",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-06T12:00:00Z"
+    },
     {
       "id": "d7de5ed037a4a39a",
       "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
@@ -134,44 +167,12 @@
       "published": "2026-12-03T12:00:00Z"
     },
     {
-      "id": "28be265c6973fd89",
-      "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-03T12:00:00Z"
-    },
-    {
-      "id": "8669971fda86d91c",
-      "title": "New plan centres persons with disabilities at heart of aid response",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-03T12:00:00Z"
-    },
-    {
       "id": "9c2c71cbe292d46b",
       "title": "Nevada relies on neighboring states for its transport fuels",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-02T14:00:00Z"
-    },
-    {
-      "id": "9e3dd3a9a487a57b",
-      "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168912",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-02T12:00:00Z"
-    },
-    {
-      "id": "357d50f73c26350b",
-      "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168920",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-02T12:00:00Z"
     },
     {
       "id": "bfb1b3e16a199eee",

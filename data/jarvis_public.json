@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T15:45:58Z",
+  "updated_at": "2026-12-07T12:55:58Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "yut9SC7IxBo",
+      "title": "US Military Attacks LPG Tanker in Gulf of Oman",
+      "published": "2026-12-07T12:37:36Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "02QbkBYUYoE",
       "title": "Israeli Settlers Attack Multiple Palestinian Villages as Pogroms Surge",
       "published": "2026-11-23T11:15:14Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "N791xJk5Y_M",
-      "title": "US Intelligence Chief Says Trump’s ‘Friend’ Label for Putin Is ‘Entirely Appropriate’",
-      "published": "2026-11-22T23:06:45Z",
       "source": "owner_confirmed_public"
     }
   ]
