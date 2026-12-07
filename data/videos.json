@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T12:55:59Z",
+  "updated_at": "2026-12-07T15:42:45Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-07T12:55:59Z"
+      "last_success_at": "2026-12-07T15:42:45Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-07T12:55:59Z"
+      "last_success_at": "2026-12-07T15:42:45Z"
     }
   ],
   "owner_confirmed_added": 14,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "3i4HQuggFrI",
+      "title": "IRAN SAYS WAR WITH U.S. REMAINS VOLATILE - WHAT WE KNOW",
+      "published": "2026-12-07T15:42:22Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -103,16 +110,17 @@
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "PdnoKd-Smjw",
-      "title": "Trump Denies Planning to Sack ‘Bad Ass’ Defence Chief Hegseth",
-      "published": "2026-12-04T01:19:01Z"
+      "video_id": "jRq9-Uq8NlY",
+      "title": "Bernie Sanders Calls AI a National Emergency, Urges Bold Action",
+      "published": "2026-12-04T01:39:08Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "jRq9-Uq8NlY",
-      "title": "Bernie Sanders Calls AI a National Emergency, Urges Bold Action",
-      "published": "2026-12-04T01:18:49Z"
+      "video_id": "PdnoKd-Smjw",
+      "title": "Trump Denies Planning to Sack ‘Bad Ass’ Defence Chief Hegseth",
+      "published": "2026-12-04T01:19:01Z"
     },
     {
       "channel": "news",
@@ -175,14 +183,6 @@
       "video_id": "zXX4eqc-gLA",
       "title": "Life-Threatening Storm Set to Pound Southern California",
       "published": "2026-12-01T20:34:52Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "YW_gKzUueXw",
-      "title": "Board of Peace Officials Are Briefing Trump and UN on Gaza Developments",
-      "published": "2026-12-01T16:10:58Z",
       "source": "owner_confirmed_public"
     },
     {

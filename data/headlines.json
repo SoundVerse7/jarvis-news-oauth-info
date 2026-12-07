@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T12:55:58Z",
+  "updated_at": "2026-12-07T15:42:44Z",
   "sources": [
     {
       "source": "UN News",
@@ -18,10 +18,50 @@
     {
       "source": "U.S. EIA",
       "status": "ok",
-      "recent_headlines": 7
+      "recent_headlines": 8
     }
   ],
   "items": [
+    {
+      "id": "2d697484bcb4b38c",
+      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "source": "U.S. EIA",
+      "category": "Energy",
+      "published": "2026-12-07T14:00:00Z"
+    },
+    {
+      "id": "dfc041165ac026e0",
+      "title": "Security Council Live: Myanmar crisis in the spotlight",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-07T12:00:00Z"
+    },
+    {
+      "id": "76297b7ba8b52337",
+      "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-07T12:00:00Z"
+    },
+    {
+      "id": "17a47b5d971815f2",
+      "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-07T12:00:00Z"
+    },
+    {
+      "id": "9422e54a99f16711",
+      "title": "Guterres: International humanitarian law under serious attack worldwide",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168944",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-07T12:00:00Z"
+    },
     {
       "id": "8c24fdf2ca990f1f",
       "title": "Humanitarians seek $37 billion for aid operations in 2027",
@@ -56,7 +96,7 @@
     },
     {
       "id": "d7de5ed037a4a39a",
-      "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+      "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
       "source": "UN News",
       "category": "World",
@@ -72,7 +112,7 @@
     },
     {
       "id": "301789a827d8b334",
-      "title": "‘Paralysed’ Security Council stalls UN chief election",
+      "title": "‘Paralysed’ Security Council stalls UN chief selection",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
       "source": "UN News",
       "category": "World",
@@ -133,38 +173,6 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-03T14:00:00Z"
-    },
-    {
-      "id": "c407694386756bfe",
-      "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168929",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-03T12:00:00Z"
-    },
-    {
-      "id": "da009c8d7696511a",
-      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-03T12:00:00Z"
-    },
-    {
-      "id": "6d2f0e37165d46e2",
-      "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168924",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-03T12:00:00Z"
-    },
-    {
-      "id": "2f6539e997ca758d",
-      "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-03T12:00:00Z"
     },
     {
       "id": "9c2c71cbe292d46b",

@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T12:55:58Z",
+  "updated_at": "2026-12-07T15:42:44Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "3i4HQuggFrI",
+      "title": "IRAN SAYS WAR WITH U.S. REMAINS VOLATILE - WHAT WE KNOW",
+      "published": "2026-12-07T15:42:24Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "OroVmGYWCJw",
       "title": "Ukraine Claims Drone Strikes on Russian Ships Off Libya: What Do We Know?",
       "published": "2026-11-23T14:16:06Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "02QbkBYUYoE",
-      "title": "Israeli Settlers Attack Multiple Palestinian Villages as Pogroms Surge",
-      "published": "2026-11-23T11:15:14Z",
       "source": "owner_confirmed_public"
     }
   ]
