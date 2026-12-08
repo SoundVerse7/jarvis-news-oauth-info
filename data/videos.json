@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:09:59Z",
+  "updated_at": "2026-12-08T13:11:47Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,38 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-08T02:09:59Z"
+      "last_success_at": "2026-12-08T13:11:47Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-08T02:09:59Z"
+      "last_success_at": "2026-12-08T13:11:47Z"
     }
   ],
-  "owner_confirmed_added": 13,
+  "owner_confirmed_added": 14,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "0G8FM4xI0A0",
+      "title": "TRUMP'S ARCH, D.C. MAKEOVER FUNDED BY TIKTOK SETTLEMENT WITH DOJ",
+      "published": "2026-12-08T12:47:10Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "YtDMaEwmYoU",
+      "title": "TRUMP THREATENS TROOP AND UKRAINE CUTS IF US GOVERNMENT SHUTS DOWN",
+      "published": "2026-12-08T12:32:38Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "3SzLYJQzUWQ",
+      "title": "TRUMP BESTOWS KENNEDY CENTER HONORS MEDALLIONS ON THIS YEAR'S AWARDEES",
+      "published": "2026-12-08T12:32:34Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -96,23 +117,18 @@
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "Rw4IhxRQGY8",
-      "title": "Putin Set to Skip Trump-Hosted G20 Summit in Florida",
-      "published": "2026-12-05T05:59:06Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "JrtFrwM_hvY",
       "title": "Thousands of Families Battle Floodwaters",
-      "published": "2026-12-04T20:51:23Z"
+      "published": "2026-12-04T20:51:26Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "f8gp_jpgPCo",
       "title": "Rubio Warns Russia War Could Spread Beyond Ukraine",
-      "published": "2026-12-04T17:32:45Z"
+      "published": "2026-12-04T17:32:48Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -167,22 +183,6 @@
       "video_id": "1z17dLzrA18",
       "title": "Trump Says He and Eisenkot ‘on Same Wavelength’",
       "published": "2026-12-02T16:42:28Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "ouqTHrWHJfU",
-      "title": "Record 1.5 Million Displaced in Haiti",
-      "published": "2026-12-01T23:31:36Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "zXX4eqc-gLA",
-      "title": "Life-Threatening Storm Set to Pound Southern California",
-      "published": "2026-12-01T20:34:52Z",
       "source": "owner_confirmed_public"
     },
     {
