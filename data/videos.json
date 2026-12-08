@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:25:03Z",
+  "updated_at": "2026-12-08T23:04:23Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-08T16:25:03Z"
+      "last_success_at": "2026-12-08T23:04:23Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-08T16:25:03Z"
+      "last_success_at": "2026-12-08T23:04:23Z"
     }
   ],
   "owner_confirmed_added": 13,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "wIg9caQKeUI",
+      "title": "SUPREME COURT TO HEAR FIGHT OVER ARIZONA VOTING LAWS",
+      "published": "2026-12-08T23:03:59Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -112,7 +119,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "k-blog1TqLg",
       "title": "Watch Live: Trump Defends His Foreign Policy Legacy at Reagan National Defense Forum",
-      "published": "2026-12-05T12:58:31Z"
+      "published": "2026-12-05T12:58:33Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -175,14 +183,6 @@
       "video_id": "f5S1pEyDtxg",
       "title": "Baaja Permitting Bill Speeds Towards Trump's Desk",
       "published": "2026-12-02T19:39:11Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "1z17dLzrA18",
-      "title": "Trump Says He and Eisenkot ‘on Same Wavelength’",
-      "published": "2026-12-02T16:42:28Z",
       "source": "owner_confirmed_public"
     },
     {

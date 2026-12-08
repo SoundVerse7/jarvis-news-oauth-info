@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T16:25:02Z",
+  "updated_at": "2026-12-08T23:04:22Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "wIg9caQKeUI",
+      "title": "SUPREME COURT TO HEAR FIGHT OVER ARIZONA VOTING LAWS",
+      "published": "2026-12-08T23:04:02Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "fiKAP8kpSHY",
       "title": "China Walks ‘Thin Line’ in Push to Prevent Another Horn of Africa War",
       "published": "2026-11-24T23:21:24Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "boqL-jF205I",
-      "title": "Colombia: Guterres Urges Renewed Commitment to Landmark Peace Deal",
-      "published": "2026-11-24T15:13:21Z",
       "source": "owner_confirmed_public"
     }
   ]

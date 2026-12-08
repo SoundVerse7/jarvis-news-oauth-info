@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:25:03Z",
+  "updated_at": "2026-12-08T23:04:22Z",
   "sources": [
     {
       "source": "UN News",
@@ -8,8 +8,7 @@
     },
     {
       "source": "Federal Reserve",
-      "status": "ok",
-      "recent_headlines": 5
+      "status": "unavailable"
     },
     {
       "source": "Bank of Canada",
@@ -29,6 +28,30 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-08T14:00:00Z"
+    },
+    {
+      "id": "5fd97838b94bcad6",
+      "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-08T12:00:00Z"
+    },
+    {
+      "id": "00964767b1e882f6",
+      "title": "Nearly 4 million Syrians return home two years after political transition",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-08T12:00:00Z"
+    },
+    {
+      "id": "55b2edf9c5adc1cd",
+      "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-08T12:00:00Z"
     },
     {
       "id": "35d3b92583a36632",
@@ -135,30 +158,6 @@
       "published": "2026-12-07T12:00:00Z"
     },
     {
-      "id": "cec12e0e8049c5d1",
-      "title": "Malawi: From surviving child marriage to running a business",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168939",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-06T12:00:00Z"
-    },
-    {
-      "id": "04f994ef07f07aa3",
-      "title": "When harmony crosses borders",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168942",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-06T12:00:00Z"
-    },
-    {
-      "id": "b55a68814c7f21a9",
-      "title": "Deadly fighting derails Ebola response in DR Congo",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-06T12:00:00Z"
-    },
-    {
       "id": "f2cef3cdd1efe5a0",
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
@@ -181,14 +180,6 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-02T14:00:00Z"
-    },
-    {
-      "id": "bfb1b3e16a199eee",
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant paym",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "source": "Federal Reserve",
-      "category": "Economy",
-      "published": "2026-12-01T21:00:00Z"
     },
     {
       "id": "43d6e77b41617fbe",
@@ -215,36 +206,12 @@
       "published": "2026-11-27T14:00:00Z"
     },
     {
-      "id": "ebcc18ee02d95aa3",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "source": "Federal Reserve",
-      "category": "Economy",
-      "published": "2026-11-25T20:00:00Z"
-    },
-    {
-      "id": "657383e9620afc1b",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-      "source": "Federal Reserve",
-      "category": "Economy",
-      "published": "2026-11-25T20:00:00Z"
-    },
-    {
       "id": "41ee440d15205b02",
       "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-11-25T14:00:00Z"
-    },
-    {
-      "id": "ee53adbaa022cb62",
-      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-      "source": "Federal Reserve",
-      "category": "Economy",
-      "published": "2026-11-24T19:00:00Z"
     }
   ]
 }
