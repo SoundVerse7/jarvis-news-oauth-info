@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:20:44Z",
+  "updated_at": "2026-12-08T16:25:03Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-08T13:20:44Z"
+      "last_success_at": "2026-12-08T16:25:03Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-08T13:20:44Z"
+      "last_success_at": "2026-12-08T16:25:03Z"
     }
   ],
-  "owner_confirmed_added": 14,
+  "owner_confirmed_added": 13,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "g64aZOF2t4U",
+      "title": "WHAT WE KNOW ABOUT NEW YORK SUBWAY KILLING OF CHEF LIANG JIE CAI",
+      "published": "2026-12-08T16:13:08Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -106,13 +113,6 @@
       "video_id": "k-blog1TqLg",
       "title": "Watch Live: Trump Defends His Foreign Policy Legacy at Reagan National Defense Forum",
       "published": "2026-12-05T12:58:31Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "7Bjk83aveIQ",
-      "title": "Why Are Democrats Seeking to Block Trump’s Nuclear Deal with Saudi Arabia?",
-      "published": "2026-12-05T05:59:21Z"
     },
     {
       "channel": "news",

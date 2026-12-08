@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T13:11:47Z",
+  "updated_at": "2026-12-08T16:25:02Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "g64aZOF2t4U",
+      "title": "WHAT WE KNOW ABOUT NEW YORK SUBWAY KILLING OF CHEF LIANG JIE CAI",
+      "published": "2026-12-08T16:13:11Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "boqL-jF205I",
       "title": "Colombia: Guterres Urges Renewed Commitment to Landmark Peace Deal",
       "published": "2026-11-24T15:13:21Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "oJ8TYhIXj7E",
-      "title": "US Seeks Answers on Nvidia’s Sale of Chips to China, Bessent Says",
-      "published": "2026-11-24T11:19:41Z",
       "source": "owner_confirmed_public"
     }
   ]

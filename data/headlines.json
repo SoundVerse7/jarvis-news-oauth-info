@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:20:44Z",
+  "updated_at": "2026-12-08T16:25:03Z",
   "sources": [
     {
       "source": "UN News",
@@ -23,6 +23,30 @@
   ],
   "items": [
     {
+      "id": "2d697484bcb4b38c",
+      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "source": "U.S. EIA",
+      "category": "Energy",
+      "published": "2026-12-08T14:00:00Z"
+    },
+    {
+      "id": "35d3b92583a36632",
+      "title": "Security Council LIVE: Tackling drug trafficking in Africa",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168958",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-08T12:00:00Z"
+    },
+    {
+      "id": "d310a191a4189d7d",
+      "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-08T12:00:00Z"
+    },
+    {
       "id": "cbfeb20c7f034acc",
       "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168955",
@@ -45,14 +69,6 @@
       "source": "UN News",
       "category": "World",
       "published": "2026-12-08T12:00:00Z"
-    },
-    {
-      "id": "2d697484bcb4b38c",
-      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-      "source": "U.S. EIA",
-      "category": "Energy",
-      "published": "2026-12-07T14:00:00Z"
     },
     {
       "id": "03fad4120928e5d1",
@@ -141,22 +157,6 @@
       "source": "UN News",
       "category": "World",
       "published": "2026-12-06T12:00:00Z"
-    },
-    {
-      "id": "d7de5ed037a4a39a",
-      "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-05T12:00:00Z"
-    },
-    {
-      "id": "41f6a8d9879f7338",
-      "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-05T12:00:00Z"
     },
     {
       "id": "f2cef3cdd1efe5a0",
