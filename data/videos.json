@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:47:55Z",
+  "updated_at": "2026-12-09T12:52:04Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-09T00:47:55Z"
+      "last_success_at": "2026-12-09T12:52:04Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-09T00:47:55Z"
+      "last_success_at": "2026-12-09T12:52:04Z"
     }
   ],
-  "owner_confirmed_added": 13,
+  "owner_confirmed_added": 14,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "ibNMPkabB3Q",
+      "title": "WHITE HOUSE COMMUNICATIONS DIRECTOR STEVEN CHEUNG TO STEP DOWN",
+      "published": "2026-12-09T12:42:56Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -112,7 +119,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "pOTByLpxZtQ",
       "title": "Trump Names Mike Waltz as White House Press Secretary",
-      "published": "2026-12-05T20:19:59Z"
+      "published": "2026-12-05T20:20:02Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -175,14 +183,6 @@
       "video_id": "UWMV_6dv6Xw",
       "title": "Southern California Braces for Flash Flooding, Mudslides",
       "published": "2026-12-03T02:00:57Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "f5S1pEyDtxg",
-      "title": "Baaja Permitting Bill Speeds Towards Trump's Desk",
-      "published": "2026-12-02T19:39:11Z",
       "source": "owner_confirmed_public"
     },
     {
