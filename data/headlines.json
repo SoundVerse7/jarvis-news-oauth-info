@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:04:22Z",
+  "updated_at": "2026-12-09T00:47:54Z",
   "sources": [
     {
       "source": "UN News",
@@ -8,7 +8,8 @@
     },
     {
       "source": "Federal Reserve",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 4
     },
     {
       "source": "Bank of Canada",
@@ -28,6 +29,14 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-08T14:00:00Z"
+    },
+    {
+      "id": "db4d7d2a318af440",
+      "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-08T12:00:00Z"
     },
     {
       "id": "5fd97838b94bcad6",
@@ -150,14 +159,6 @@
       "published": "2026-12-07T12:00:00Z"
     },
     {
-      "id": "8c24fdf2ca990f1f",
-      "title": "Humanitarians seek $37 billion for aid operations in 2027",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168943",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-07T12:00:00Z"
-    },
-    {
       "id": "f2cef3cdd1efe5a0",
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
@@ -182,6 +183,14 @@
       "published": "2026-12-02T14:00:00Z"
     },
     {
+      "id": "bfb1b3e16a199eee",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant paym",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "source": "Federal Reserve",
+      "category": "Economy",
+      "published": "2026-12-01T21:00:00Z"
+    },
+    {
       "id": "43d6e77b41617fbe",
       "title": "Hawaii imports fuel to supplement its lone oil refinery",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
@@ -204,6 +213,22 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-11-27T14:00:00Z"
+    },
+    {
+      "id": "ebcc18ee02d95aa3",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "source": "Federal Reserve",
+      "category": "Economy",
+      "published": "2026-11-25T20:00:00Z"
+    },
+    {
+      "id": "657383e9620afc1b",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "source": "Federal Reserve",
+      "category": "Economy",
+      "published": "2026-11-25T20:00:00Z"
     },
     {
       "id": "41ee440d15205b02",
