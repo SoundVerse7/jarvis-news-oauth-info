@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:57:04Z",
+  "updated_at": "2026-12-09T16:19:39Z",
   "sources": [
     {
       "source": "UN News",
@@ -23,9 +23,33 @@
   ],
   "items": [
     {
-      "id": "2d697484bcb4b38c",
+      "id": "4e396b5c52b9369d",
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "source": "U.S. EIA",
+      "category": "Energy",
+      "published": "2026-12-09T14:00:00Z"
+    },
+    {
+      "id": "c6893394c9096693",
+      "title": "Malaria efforts have saved 15 million lives since 2000 - but progress is slowing",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-09T12:00:00Z"
+    },
+    {
+      "id": "8a4ece953730d71c",
+      "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168964",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-09T12:00:00Z"
+    },
+    {
+      "id": "0249256a52f8ec54",
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-08T14:00:00Z"
@@ -103,6 +127,14 @@
       "published": "2026-12-08T12:00:00Z"
     },
     {
+      "id": "2d697484bcb4b38c",
+      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "source": "U.S. EIA",
+      "category": "Energy",
+      "published": "2026-12-07T14:00:00Z"
+    },
+    {
       "id": "03fad4120928e5d1",
       "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168951",
@@ -138,22 +170,6 @@
       "id": "76297b7ba8b52337",
       "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-07T12:00:00Z"
-    },
-    {
-      "id": "17a47b5d971815f2",
-      "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-07T12:00:00Z"
-    },
-    {
-      "id": "9422e54a99f16711",
-      "title": "Guterres: International humanitarian law under serious attack worldwide",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168944",
       "source": "UN News",
       "category": "World",
       "published": "2026-12-07T12:00:00Z"
@@ -229,14 +245,6 @@
       "source": "Federal Reserve",
       "category": "Economy",
       "published": "2026-11-25T20:00:00Z"
-    },
-    {
-      "id": "41ee440d15205b02",
-      "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
-      "source": "U.S. EIA",
-      "category": "Energy",
-      "published": "2026-11-25T14:00:00Z"
     }
   ]
 }

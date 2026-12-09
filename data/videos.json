@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:57:04Z",
+  "updated_at": "2026-12-09T16:19:40Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-09T12:57:04Z"
+      "last_success_at": "2026-12-09T16:19:40Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-09T12:57:04Z"
+      "last_success_at": "2026-12-09T16:19:40Z"
     }
   ],
   "owner_confirmed_added": 13,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "W_NmHORfaIE",
+      "title": "BESSENT AND CLAYTON ANNOUNCE NEW SANCTIONS AGAINST 'ILLICIT SHIPPING FACILITATORS' HELPING IRAN",
+      "published": "2026-12-09T16:04:43Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -112,7 +119,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "Gv_LofRFylk",
       "title": "Luigi Mangione's Defense Argues for Sentence No More Than 25 Years",
-      "published": "2026-12-06T12:46:30Z"
+      "published": "2026-12-06T12:46:33Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -176,14 +184,6 @@
       "video_id": "V7qmfTroilE",
       "title": "7 Shocking Signs Society Is Normalizing War and Political Violence",
       "published": "2026-12-03T10:41:53Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "UWMV_6dv6Xw",
-      "title": "Southern California Braces for Flash Flooding, Mudslides",
-      "published": "2026-12-03T02:00:57Z",
-      "source": "owner_confirmed_public"
     },
     {
       "channel": "original",
