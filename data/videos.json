@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T04:14:40Z",
+  "updated_at": "2026-12-10T14:37:03Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-10T04:14:40Z"
+      "last_success_at": "2026-12-10T14:37:03Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-10T04:14:40Z"
+      "last_success_at": "2026-12-10T14:37:03Z"
     }
   ],
   "owner_confirmed_added": 15,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "7dnjlmzRzF0",
+      "title": "CANADA’S SPECIAL ELECTIONS GIVE CARNEY A BOOST – AND A WARNING",
+      "published": "2026-12-10T14:36:45Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -112,7 +119,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "sZM7q_5caY8",
       "title": "ONE OF LAST WW2 NAVAJO CODE TALKERS DIES",
-      "published": "2026-12-07T21:44:25Z"
+      "published": "2026-12-07T21:44:27Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -168,14 +176,6 @@
       "video_id": "JrtFrwM_hvY",
       "title": "Thousands of Families Battle Floodwaters",
       "published": "2026-12-04T20:51:26Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "f8gp_jpgPCo",
-      "title": "Rubio Warns Russia War Could Spread Beyond Ukraine",
-      "published": "2026-12-04T17:32:48Z",
       "source": "owner_confirmed_public"
     },
     {

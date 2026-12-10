@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T00:33:04Z",
+  "updated_at": "2026-12-10T14:37:03Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "7dnjlmzRzF0",
+      "title": "CANADA’S SPECIAL ELECTIONS GIVE CARNEY A BOOST – AND A WARNING",
+      "published": "2026-12-10T14:36:48Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "ShWpge5pX8E",
       "title": "Duran Duran Guitarist Andy Taylor Dies at 65",
       "published": "2026-11-26T18:00:09Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "-d8xMyWxxKw",
-      "title": "Trump Administration Deported US Citizen to Mexico, DOJ Admits in Court",
-      "published": "2026-11-26T01:37:18Z",
       "source": "owner_confirmed_public"
     }
   ]
