@@ -1,10 +1,9 @@
 {
-  "updated_at": "2026-12-09T16:19:39Z",
+  "updated_at": "2026-12-10T00:33:04Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "ok",
-      "recent_headlines": 18
+      "status": "unavailable"
     },
     {
       "source": "Federal Reserve",
@@ -22,6 +21,22 @@
     }
   ],
   "items": [
+    {
+      "id": "8855bc9babf29b29",
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "Federal Reserve",
+      "category": "Economy",
+      "published": "2026-12-09T19:00:00Z"
+    },
+    {
+      "id": "0d24312979791744",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "source": "Federal Reserve",
+      "category": "Economy",
+      "published": "2026-12-09T19:00:00Z"
+    },
     {
       "id": "4e396b5c52b9369d",
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
@@ -229,22 +244,6 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-11-27T14:00:00Z"
-    },
-    {
-      "id": "ebcc18ee02d95aa3",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "source": "Federal Reserve",
-      "category": "Economy",
-      "published": "2026-11-25T20:00:00Z"
-    },
-    {
-      "id": "657383e9620afc1b",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-      "source": "Federal Reserve",
-      "category": "Economy",
-      "published": "2026-11-25T20:00:00Z"
     }
   ]
 }

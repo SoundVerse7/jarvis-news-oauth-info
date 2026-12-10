@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T16:19:40Z",
+  "updated_at": "2026-12-10T00:33:04Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-09T16:19:40Z"
+      "last_success_at": "2026-12-10T00:33:04Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-09T16:19:40Z"
+      "last_success_at": "2026-12-10T00:33:04Z"
     }
   ],
-  "owner_confirmed_added": 13,
+  "owner_confirmed_added": 12,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "l8C345AAObo",
+      "title": "AN ECONOMIC ‘RECKONING’? US TREASURY’S BESSENT ANNOUNCES NEW IRAN SANCTIONS",
+      "published": "2026-12-10T00:32:43Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -106,13 +113,6 @@
       "video_id": "Ti4njdWm4Wg",
       "title": "Trump Renames California Forest After John Wayne",
       "published": "2026-12-06T15:35:52Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "H3NckxQKUNw",
-      "title": "Top Rubio Aide Becomes the Latest Senior Official to Leave US State Department",
-      "published": "2026-12-06T13:36:55Z"
     },
     {
       "channel": "news",
