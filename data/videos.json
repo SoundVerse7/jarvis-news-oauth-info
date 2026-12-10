@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T00:33:04Z",
+  "updated_at": "2026-12-10T04:14:40Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,38 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-10T00:33:04Z"
+      "last_success_at": "2026-12-10T04:14:40Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-10T00:33:04Z"
+      "last_success_at": "2026-12-10T04:14:40Z"
     }
   ],
-  "owner_confirmed_added": 12,
+  "owner_confirmed_added": 15,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "afIOiUrTByc",
+      "title": "TRUMP SHARES CONCEPT IMAGES OF PROPOSED LINCOLN MEMORIAL PROMENADE",
+      "published": "2026-12-10T03:21:06Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "l7e2498ReWA",
+      "title": "FEDERAL COURT BLOCKS TRUMP ADMINISTRATION'S POSTING OF UNREDACTED 'USAID FILES'",
+      "published": "2026-12-10T03:20:59Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "4e8xgJaIKsg",
+      "title": "TRUMP URGES FED TO CUT BORROWING COSTS AS RATE HIKE LOOMS",
+      "published": "2026-12-10T03:20:55Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -98,21 +119,24 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "3i4HQuggFrI",
       "title": "IRAN SAYS WAR WITH U.S. REMAINS VOLATILE - WHAT WE KNOW",
-      "published": "2026-12-07T15:42:22Z"
+      "published": "2026-12-07T15:42:24Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "yut9SC7IxBo",
       "title": "US Military Attacks LPG Tanker in Gulf of Oman",
-      "published": "2026-12-07T12:37:34Z"
+      "published": "2026-12-07T12:37:36Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "Ti4njdWm4Wg",
       "title": "Trump Renames California Forest After John Wayne",
-      "published": "2026-12-06T15:35:52Z"
+      "published": "2026-12-06T15:35:54Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -152,30 +176,6 @@
       "video_id": "f8gp_jpgPCo",
       "title": "Rubio Warns Russia War Could Spread Beyond Ukraine",
       "published": "2026-12-04T17:32:48Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "jRq9-Uq8NlY",
-      "title": "Bernie Sanders Calls AI a National Emergency, Urges Bold Action",
-      "published": "2026-12-04T01:39:08Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "1a82qor0IqM",
-      "title": "Rubio Meets NATO Ministers Amid Deepening Divisions",
-      "published": "2026-12-03T20:04:59Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "04inXtjk_Lc",
-      "title": "Billionaire Investor Warren Buffett Dies at 96",
-      "published": "2026-12-03T16:51:26Z",
       "source": "owner_confirmed_public"
     },
     {
