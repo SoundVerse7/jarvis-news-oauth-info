@@ -1,15 +1,14 @@
 {
-  "updated_at": "2026-12-10T16:25:04Z",
+  "updated_at": "2026-12-10T19:52:12Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "ok",
-      "recent_headlines": 18
+      "status": "unavailable"
     },
     {
       "source": "Federal Reserve",
       "status": "ok",
-      "recent_headlines": 4
+      "recent_headlines": 5
     },
     {
       "source": "Bank of Canada",
@@ -22,6 +21,14 @@
     }
   ],
   "items": [
+    {
+      "id": "9ce4ebd9066d7f81",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "source": "Federal Reserve",
+      "category": "Economy",
+      "published": "2026-12-10T16:45:00Z"
+    },
     {
       "id": "ddaba7434a1ce89c",
       "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
