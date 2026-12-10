@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T14:37:03Z",
+  "updated_at": "2026-12-10T16:25:05Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-10T14:37:03Z"
+      "last_success_at": "2026-12-10T16:25:05Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-10T14:37:03Z"
+      "last_success_at": "2026-12-10T16:25:05Z"
     }
   ],
-  "owner_confirmed_added": 15,
+  "owner_confirmed_added": 14,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "gijqIj4cx7A",
+      "title": "MODI HEADS TO EUROPE, CANADA FOR MEGA TRADE DEALS UNDER TRUMP TARIFF SHADOW",
+      "published": "2026-12-10T16:24:46Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -106,13 +113,6 @@
       "video_id": "YtDMaEwmYoU",
       "title": "TRUMP THREATENS TROOP AND UKRAINE CUTS IF US GOVERNMENT SHUTS DOWN",
       "published": "2026-12-08T12:32:38Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "3SzLYJQzUWQ",
-      "title": "TRUMP BESTOWS KENNEDY CENTER HONORS MEDALLIONS ON THIS YEAR'S AWARDEES",
-      "published": "2026-12-08T12:32:34Z"
     },
     {
       "channel": "news",

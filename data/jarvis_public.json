@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T14:37:03Z",
+  "updated_at": "2026-12-10T16:25:04Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "gijqIj4cx7A",
+      "title": "MODI HEADS TO EUROPE, CANADA FOR MEGA TRADE DEALS UNDER TRUMP TARIFF SHADOW",
+      "published": "2026-12-10T16:24:48Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "EaPqXBlUnMs",
       "title": "Explosion Rocks Bangkok Oil Depot",
       "published": "2026-11-26T20:57:26Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "ShWpge5pX8E",
-      "title": "Duran Duran Guitarist Andy Taylor Dies at 65",
-      "published": "2026-11-26T18:00:09Z",
       "source": "owner_confirmed_public"
     }
   ]
