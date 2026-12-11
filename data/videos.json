@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T01:58:11Z",
+  "updated_at": "2026-12-11T10:20:16Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,38 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-11T01:58:11Z"
+      "last_success_at": "2026-12-11T10:20:16Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-11T01:58:11Z"
+      "last_success_at": "2026-12-11T10:20:16Z"
     }
   ],
-  "owner_confirmed_added": 13,
+  "owner_confirmed_added": 16,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "8V9oW21Jq68",
+      "title": "GENDER-BASED VIOLENCE SURGES ACROSS CRISES WORLDWIDE",
+      "published": "2026-12-11T05:56:58Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "lvrpwiVyOhk",
+      "title": "KASH PATEL TRAVELED TO RUSSIA ON UNANNOUNCED TRIP",
+      "published": "2026-12-11T03:05:17Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "4BwqfckM8UY",
+      "title": "WHY ZELENSKYY DOESN’T THINK TRUMP WANTS UKRAINE TO WIN",
+      "published": "2026-12-11T03:05:12Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -98,21 +119,24 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "wIg9caQKeUI",
       "title": "SUPREME COURT TO HEAR FIGHT OVER ARIZONA VOTING LAWS",
-      "published": "2026-12-08T23:03:59Z"
+      "published": "2026-12-08T23:04:02Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "g64aZOF2t4U",
       "title": "WHAT WE KNOW ABOUT NEW YORK SUBWAY KILLING OF CHEF LIANG JIE CAI",
-      "published": "2026-12-08T16:13:08Z"
+      "published": "2026-12-08T16:13:11Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "0G8FM4xI0A0",
       "title": "TRUMP'S ARCH, D.C. MAKEOVER FUNDED BY TIKTOK SETTLEMENT WITH DOJ",
-      "published": "2026-12-08T12:47:10Z"
+      "published": "2026-12-08T12:47:14Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -152,30 +176,6 @@
       "video_id": "Gv_LofRFylk",
       "title": "Luigi Mangione's Defense Argues for Sentence No More Than 25 Years",
       "published": "2026-12-06T12:46:33Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "pOTByLpxZtQ",
-      "title": "Trump Names Mike Waltz as White House Press Secretary",
-      "published": "2026-12-05T20:20:02Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "k-blog1TqLg",
-      "title": "Watch Live: Trump Defends His Foreign Policy Legacy at Reagan National Defense Forum",
-      "published": "2026-12-05T12:58:33Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "JrtFrwM_hvY",
-      "title": "Thousands of Families Battle Floodwaters",
-      "published": "2026-12-04T20:51:26Z",
       "source": "owner_confirmed_public"
     },
     {
