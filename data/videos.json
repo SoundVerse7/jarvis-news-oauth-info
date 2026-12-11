@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:20:16Z",
+  "updated_at": "2026-12-11T13:17:58Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,31 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-11T10:20:16Z"
+      "last_success_at": "2026-12-11T13:17:58Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-11T10:20:16Z"
+      "last_success_at": "2026-12-11T13:17:58Z"
     }
   ],
-  "owner_confirmed_added": 16,
+  "owner_confirmed_added": 17,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "U4FNgkXmEXg",
+      "title": "TRUMP SIGNS NEW US CRIME ORDERS - WHAT WE KNOW",
+      "published": "2026-12-11T12:41:33Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "dCfqA9dKbow",
+      "title": "IRAN WAR LIVE: RUBIO SAYS ECONOMIC PRESSURE AGAINST IRAN WILL CONTINUE",
+      "published": "2026-12-11T12:41:18Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -105,14 +119,16 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "W_NmHORfaIE",
       "title": "BESSENT AND CLAYTON ANNOUNCE NEW SANCTIONS AGAINST 'ILLICIT SHIPPING FACILITATORS' HELPING IRAN",
-      "published": "2026-12-09T16:04:43Z"
+      "published": "2026-12-09T16:04:45Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "ibNMPkabB3Q",
       "title": "WHITE HOUSE COMMUNICATIONS DIRECTOR STEVEN CHEUNG TO STEP DOWN",
-      "published": "2026-12-09T12:42:56Z"
+      "published": "2026-12-09T12:42:59Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -160,22 +176,6 @@
       "video_id": "yut9SC7IxBo",
       "title": "US Military Attacks LPG Tanker in Gulf of Oman",
       "published": "2026-12-07T12:37:36Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "Ti4njdWm4Wg",
-      "title": "Trump Renames California Forest After John Wayne",
-      "published": "2026-12-06T15:35:54Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "Gv_LofRFylk",
-      "title": "Luigi Mangione's Defense Argues for Sentence No More Than 25 Years",
-      "published": "2026-12-06T12:46:33Z",
       "source": "owner_confirmed_public"
     },
     {
