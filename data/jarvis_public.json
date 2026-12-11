@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T16:25:04Z",
+  "updated_at": "2026-12-11T01:58:10Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "XynN4j0EIAk",
+      "title": "JUDGE TO RULE IF LUIGI MANGIONE'S STATE MURDER TRIAL CAN MOVE FORWARD",
+      "published": "2026-12-11T01:57:54Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "_nubdThzzio",
       "title": "Will Bad Weather Disrupt Thanksgiving Travel?",
       "published": "2026-11-30T15:35:38Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "EaPqXBlUnMs",
-      "title": "Explosion Rocks Bangkok Oil Depot",
-      "published": "2026-11-26T20:57:26Z",
       "source": "owner_confirmed_public"
     }
   ]

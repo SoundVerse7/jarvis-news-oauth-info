@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:52:13Z",
+  "updated_at": "2026-12-11T01:58:11Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-10T19:52:13Z"
+      "last_success_at": "2026-12-11T01:58:11Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-10T19:52:13Z"
+      "last_success_at": "2026-12-11T01:58:11Z"
     }
   ],
-  "owner_confirmed_added": 14,
+  "owner_confirmed_added": 13,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "XynN4j0EIAk",
+      "title": "JUDGE TO RULE IF LUIGI MANGIONE'S STATE MURDER TRIAL CAN MOVE FORWARD",
+      "published": "2026-12-11T01:57:51Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -106,13 +113,6 @@
       "video_id": "0G8FM4xI0A0",
       "title": "TRUMP'S ARCH, D.C. MAKEOVER FUNDED BY TIKTOK SETTLEMENT WITH DOJ",
       "published": "2026-12-08T12:47:10Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "YtDMaEwmYoU",
-      "title": "TRUMP THREATENS TROOP AND UKRAINE CUTS IF US GOVERNMENT SHUTS DOWN",
-      "published": "2026-12-08T12:32:38Z"
     },
     {
       "channel": "news",

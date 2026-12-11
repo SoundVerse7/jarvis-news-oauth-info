@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-10T19:52:12Z",
+  "updated_at": "2026-12-11T01:58:10Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 18
     },
     {
       "source": "Federal Reserve",
@@ -28,6 +29,54 @@
       "source": "Federal Reserve",
       "category": "Economy",
       "published": "2026-12-10T16:45:00Z"
+    },
+    {
+      "id": "201d8071241e9e9b",
+      "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "9f6d15b22945cb40",
+      "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168982",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "269f970e20a3ff54",
+      "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "b50ff7230f2ad1f7",
+      "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "83c08f9fad7ff077",
+      "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168977",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "5afdff43bd07faf6",
+      "title": "Security Council LIVE: Afghanistan in the spotlight",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-10T12:00:00Z"
     },
     {
       "id": "ddaba7434a1ce89c",
@@ -140,54 +189,6 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-08T14:00:00Z"
-    },
-    {
-      "id": "db4d7d2a318af440",
-      "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-08T12:00:00Z"
-    },
-    {
-      "id": "5fd97838b94bcad6",
-      "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168962",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-08T12:00:00Z"
-    },
-    {
-      "id": "00964767b1e882f6",
-      "title": "Nearly 4 million Syrians return home two years after political transition",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-08T12:00:00Z"
-    },
-    {
-      "id": "55b2edf9c5adc1cd",
-      "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-08T12:00:00Z"
-    },
-    {
-      "id": "35d3b92583a36632",
-      "title": "Security Council LIVE: Tackling drug trafficking in Africa",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168958",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-08T12:00:00Z"
-    },
-    {
-      "id": "d310a191a4189d7d",
-      "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-08T12:00:00Z"
     },
     {
       "id": "2d697484bcb4b38c",
