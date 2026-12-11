@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T13:17:58Z",
+  "updated_at": "2026-12-11T16:58:44Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-11T13:17:58Z"
+      "last_success_at": "2026-12-11T16:58:44Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-11T13:17:58Z"
+      "last_success_at": "2026-12-11T16:58:44Z"
     }
   ],
   "owner_confirmed_added": 17,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "6GNvLuSPAhg",
+      "title": "TRUMP SAYS US WILL EXTEND TRADE TRUCE WITH CHINA",
+      "published": "2026-12-11T16:58:24Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -112,7 +119,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "l8C345AAObo",
       "title": "AN ECONOMIC ‘RECKONING’? US TREASURY’S BESSENT ANNOUNCES NEW IRAN SANCTIONS",
-      "published": "2026-12-10T00:32:43Z"
+      "published": "2026-12-10T00:32:46Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -168,14 +176,6 @@
       "video_id": "3i4HQuggFrI",
       "title": "IRAN SAYS WAR WITH U.S. REMAINS VOLATILE - WHAT WE KNOW",
       "published": "2026-12-07T15:42:24Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "yut9SC7IxBo",
-      "title": "US Military Attacks LPG Tanker in Gulf of Oman",
-      "published": "2026-12-07T12:37:36Z",
       "source": "owner_confirmed_public"
     },
     {
