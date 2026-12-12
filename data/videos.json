@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T01:30:06Z",
+  "updated_at": "2026-12-12T04:17:07Z",
   "channels": [
     {
       "key": "original",
@@ -17,26 +17,32 @@
   "status": [
     {
       "channel": "original",
-      "status": "unavailable",
+      "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-11T16:58:44Z"
+      "last_success_at": "2026-12-12T04:17:07Z"
     },
     {
       "channel": "news",
-      "status": "unavailable",
-      "videos": 20,
-      "last_success_at": "2026-12-11T16:58:44Z"
+      "status": "ok",
+      "videos": 12,
+      "last_success_at": "2026-12-12T04:17:07Z"
     }
   ],
-  "owner_confirmed_added": 17,
+  "owner_confirmed_added": 16,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "QSee5sSoV70",
+      "title": "TRUMP PREDICTS AOC WILL ‘MOST LIKELY’ BECOME SENATOR",
+      "published": "2026-12-12T01:26:34Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "yCdt9wj1AxY",
       "title": "US ENDS TEMPORARY PROTECTED STATUS FOR ELIGIBLE LEBANESE PEOPLE",
-      "published": "2026-12-12T01:29:38Z",
-      "source": "owner_confirmed_public"
+      "published": "2026-12-12T01:26:18Z"
     },
     {
       "channel": "news",
@@ -111,20 +117,6 @@
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "l7e2498ReWA",
-      "title": "FEDERAL COURT BLOCKS TRUMP ADMINISTRATION'S POSTING OF UNREDACTED 'USAID FILES'",
-      "published": "2026-12-10T03:20:59Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "4e8xgJaIKsg",
-      "title": "TRUMP URGES FED TO CUT BORROWING COSTS AS RATE HIKE LOOMS",
-      "published": "2026-12-10T03:20:55Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "l8C345AAObo",
       "title": "AN ECONOMIC ‘RECKONING’? US TREASURY’S BESSENT ANNOUNCES NEW IRAN SANCTIONS",
       "published": "2026-12-10T00:32:46Z",
@@ -176,6 +168,14 @@
       "video_id": "sZM7q_5caY8",
       "title": "ONE OF LAST WW2 NAVAJO CODE TALKERS DIES",
       "published": "2026-12-07T21:44:27Z",
+      "source": "owner_confirmed_public"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "3i4HQuggFrI",
+      "title": "IRAN SAYS WAR WITH U.S. REMAINS VOLATILE - WHAT WE KNOW",
+      "published": "2026-12-07T15:42:24Z",
       "source": "owner_confirmed_public"
     },
     {

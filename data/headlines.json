@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-12T01:30:05Z",
+  "updated_at": "2026-12-12T04:17:07Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 18
     },
     {
       "source": "Federal Reserve",
@@ -29,6 +30,54 @@
       "source": "Federal Reserve",
       "category": "Economy",
       "published": "2026-12-11T16:00:00Z"
+    },
+    {
+      "id": "3f9fdac87208f379",
+      "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168992",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-11T12:00:00Z"
+    },
+    {
+      "id": "fb2f0cdf528044ba",
+      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-11T12:00:00Z"
+    },
+    {
+      "id": "a0c75272eb797c7a",
+      "title": "Security Council LIVE: Syria’s fragile progress",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-11T12:00:00Z"
+    },
+    {
+      "id": "cb65f4108a61a1db",
+      "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-11T12:00:00Z"
+    },
+    {
+      "id": "064ab63be2b67b5e",
+      "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-11T12:00:00Z"
+    },
+    {
+      "id": "b3cfed40c2152945",
+      "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-11T12:00:00Z"
     },
     {
       "id": "9ce4ebd9066d7f81",
@@ -154,54 +203,6 @@
       "id": "09e680a2f828eb40",
       "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-09T12:00:00Z"
-    },
-    {
-      "id": "ca0df0bbb4c61267",
-      "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-09T12:00:00Z"
-    },
-    {
-      "id": "781041670c0c2b8c",
-      "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-09T12:00:00Z"
-    },
-    {
-      "id": "0f927599073e80bc",
-      "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168967",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-09T12:00:00Z"
-    },
-    {
-      "id": "6c6b3b848cff4834",
-      "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-09T12:00:00Z"
-    },
-    {
-      "id": "c6893394c9096693",
-      "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-09T12:00:00Z"
-    },
-    {
-      "id": "8a4ece953730d71c",
-      "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168964",
       "source": "UN News",
       "category": "World",
       "published": "2026-12-09T12:00:00Z"
