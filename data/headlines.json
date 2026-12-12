@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T16:58:43Z",
+  "updated_at": "2026-12-12T01:30:05Z",
   "sources": [
     {
       "source": "UN News",
@@ -12,7 +12,8 @@
     },
     {
       "source": "Bank of Canada",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 7
     },
     {
       "source": "U.S. EIA",
@@ -36,6 +37,14 @@
       "source": "Federal Reserve",
       "category": "Economy",
       "published": "2026-12-10T16:45:00Z"
+    },
+    {
+      "id": "51f68a79398c9767",
+      "title": "CIMPA seeking comments on Best Practices for Haircuts in Non-Centrally Cleared Repurchase Transactions",
+      "url": "https://www.bankofcanada.ca/2026/12/cimpa-seeking-comments-best-practices-haircuts-non-centrally-cleared-repurchase-transactions/",
+      "source": "Bank of Canada",
+      "category": "Economy",
+      "published": "2026-12-10T14:00:36Z"
     },
     {
       "id": "201d8071241e9e9b",
@@ -108,6 +117,14 @@
       "source": "UN News",
       "category": "World",
       "published": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "3546a7374234247b",
+      "title": "Bank of Canada launches the 2027 Fellowship Program",
+      "url": "https://www.bankofcanada.ca/research/engaging-with-the-research-community/fellowship-program/",
+      "source": "Bank of Canada",
+      "category": "Economy",
+      "published": "2026-12-10T10:00:37Z"
     },
     {
       "id": "8855bc9babf29b29",
@@ -190,6 +207,38 @@
       "published": "2026-12-09T12:00:00Z"
     },
     {
+      "id": "dd97d14a8cb1bf21",
+      "title": "Press Conference: Policy Rate Announcement — December 2026",
+      "url": "https://www.bankofcanada.ca/multimedia/press-conference-policy-rate-announcement-december-2026/",
+      "source": "Bank of Canada",
+      "category": "Economy",
+      "published": "2026-12-09T10:30:27Z"
+    },
+    {
+      "id": "d46ca2b1f7d36393",
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "source": "Bank of Canada",
+      "category": "Economy",
+      "published": "2026-12-09T09:47:11Z"
+    },
+    {
+      "id": "9117507b19aca98d",
+      "title": "Monetary Policy Decision Press Conference Opening Statement",
+      "url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/",
+      "source": "Bank of Canada",
+      "category": "Economy",
+      "published": "2026-12-09T09:45:34Z"
+    },
+    {
+      "id": "d3115ca514f8e489",
+      "title": "Bank of Canada interest rate announcement",
+      "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/",
+      "source": "Bank of Canada",
+      "category": "Economy",
+      "published": "2026-12-09T09:45:20Z"
+    },
+    {
       "id": "0249256a52f8ec54",
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
@@ -244,6 +293,14 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-01T14:00:00Z"
+    },
+    {
+      "id": "8ed9187788654771",
+      "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
+      "url": "https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/",
+      "source": "Bank of Canada",
+      "category": "Economy",
+      "published": "2026-12-01T10:00:54Z"
     },
     {
       "id": "522d0fde4023c9aa",

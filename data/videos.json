@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T16:58:44Z",
+  "updated_at": "2026-12-12T01:30:06Z",
   "channels": [
     {
       "key": "original",
@@ -17,19 +17,27 @@
   "status": [
     {
       "channel": "original",
-      "status": "ok",
+      "status": "unavailable",
       "videos": 12,
       "last_success_at": "2026-12-11T16:58:44Z"
     },
     {
       "channel": "news",
-      "status": "ok",
-      "videos": 12,
+      "status": "unavailable",
+      "videos": 20,
       "last_success_at": "2026-12-11T16:58:44Z"
     }
   ],
   "owner_confirmed_added": 17,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "yCdt9wj1AxY",
+      "title": "US ENDS TEMPORARY PROTECTED STATUS FOR ELIGIBLE LEBANESE PEOPLE",
+      "published": "2026-12-12T01:29:38Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -168,14 +176,6 @@
       "video_id": "sZM7q_5caY8",
       "title": "ONE OF LAST WW2 NAVAJO CODE TALKERS DIES",
       "published": "2026-12-07T21:44:27Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "3i4HQuggFrI",
-      "title": "IRAN SAYS WAR WITH U.S. REMAINS VOLATILE - WHAT WE KNOW",
-      "published": "2026-12-07T15:42:24Z",
       "source": "owner_confirmed_public"
     },
     {
