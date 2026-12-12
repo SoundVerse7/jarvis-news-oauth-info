@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:34:20Z",
+  "updated_at": "2026-12-12T18:02:20Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-12T14:34:20Z"
+      "last_success_at": "2026-12-12T18:02:20Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-12T14:34:20Z"
+      "last_success_at": "2026-12-12T18:02:20Z"
     }
   ],
   "owner_confirmed_added": 15,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "Rm5CPETd2cI",
+      "title": "DATA BREACH HITS EUROPEAN AIRLINES INCLUDING RYANAIR, WIZZ AIR",
+      "published": "2026-12-12T18:02:01Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -112,7 +119,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "7dnjlmzRzF0",
       "title": "CANADA’S SPECIAL ELECTIONS GIVE CARNEY A BOOST – AND A WARNING",
-      "published": "2026-12-10T14:36:45Z"
+      "published": "2026-12-10T14:36:48Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -168,14 +176,6 @@
       "video_id": "sZM7q_5caY8",
       "title": "ONE OF LAST WW2 NAVAJO CODE TALKERS DIES",
       "published": "2026-12-07T21:44:27Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "3i4HQuggFrI",
-      "title": "IRAN SAYS WAR WITH U.S. REMAINS VOLATILE - WHAT WE KNOW",
-      "published": "2026-12-07T15:42:24Z",
       "source": "owner_confirmed_public"
     },
     {

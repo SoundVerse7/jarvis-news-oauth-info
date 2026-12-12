@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T14:34:20Z",
+  "updated_at": "2026-12-12T18:02:19Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "Rm5CPETd2cI",
+      "title": "DATA BREACH HITS EUROPEAN AIRLINES INCLUDING RYANAIR, WIZZ AIR",
+      "published": "2026-12-12T18:02:04Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "ouqTHrWHJfU",
       "title": "Record 1.5 Million Displaced in Haiti",
       "published": "2026-12-01T23:31:36Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "zXX4eqc-gLA",
-      "title": "Life-Threatening Storm Set to Pound Southern California",
-      "published": "2026-12-01T20:34:52Z",
       "source": "owner_confirmed_public"
     }
   ]
