@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:17:07Z",
+  "updated_at": "2026-12-12T14:34:20Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-12T04:17:07Z"
+      "last_success_at": "2026-12-12T14:34:20Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-12T04:17:07Z"
+      "last_success_at": "2026-12-12T14:34:20Z"
     }
   ],
-  "owner_confirmed_added": 16,
+  "owner_confirmed_added": 15,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "3NtAOvf3974",
+      "title": "TRUMP PREDICTS ISRAELI FOREIGN RELATIONS TO IMPROVE UNDER EISENKOT",
+      "published": "2026-12-12T14:29:54Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -106,13 +113,6 @@
       "video_id": "7dnjlmzRzF0",
       "title": "CANADA’S SPECIAL ELECTIONS GIVE CARNEY A BOOST – AND A WARNING",
       "published": "2026-12-10T14:36:45Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "afIOiUrTByc",
-      "title": "TRUMP SHARES CONCEPT IMAGES OF PROPOSED LINCOLN MEMORIAL PROMENADE",
-      "published": "2026-12-10T03:21:06Z"
     },
     {
       "channel": "news",

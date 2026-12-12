@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T01:30:05Z",
+  "updated_at": "2026-12-12T14:34:20Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "3NtAOvf3974",
+      "title": "TRUMP PREDICTS ISRAELI FOREIGN RELATIONS TO IMPROVE UNDER EISENKOT",
+      "published": "2026-12-12T14:29:57Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "zXX4eqc-gLA",
       "title": "Life-Threatening Storm Set to Pound Southern California",
       "published": "2026-12-01T20:34:52Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "YW_gKzUueXw",
-      "title": "Board of Peace Officials Are Briefing Trump and UN on Gaza Developments",
-      "published": "2026-12-01T16:10:58Z",
       "source": "owner_confirmed_public"
     }
   ]
