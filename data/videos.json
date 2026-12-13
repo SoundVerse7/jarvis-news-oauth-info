@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:24:53Z",
+  "updated_at": "2026-12-13T18:29:35Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-13T14:24:53Z"
+      "last_success_at": "2026-12-13T18:29:35Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-13T14:24:53Z"
+      "last_success_at": "2026-12-13T18:29:35Z"
     }
   ],
-  "owner_confirmed_added": 15,
+  "owner_confirmed_added": 14,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "KItqGYW08bM",
+      "title": "XI LEAVES FOR MIAMI G20 SUMMIT, WHILE TRUMP SAYS PUTIN WILL JOIN VIA ZOOM",
+      "published": "2026-12-13T18:19:19Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -106,13 +113,6 @@
       "video_id": "lvrpwiVyOhk",
       "title": "KASH PATEL TRAVELED TO RUSSIA ON UNANNOUNCED TRIP",
       "published": "2026-12-11T03:05:17Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "4BwqfckM8UY",
-      "title": "WHY ZELENSKYY DOESN’T THINK TRUMP WANTS UKRAINE TO WIN",
-      "published": "2026-12-11T03:05:12Z"
     },
     {
       "channel": "news",
