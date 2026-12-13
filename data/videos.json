@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T20:48:12Z",
+  "updated_at": "2026-12-13T02:16:43Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,25 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-12T20:48:12Z"
+      "last_success_at": "2026-12-13T02:16:43Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-12T20:48:12Z"
+      "last_success_at": "2026-12-13T02:16:43Z"
     }
   ],
   "owner_confirmed_added": 15,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "SFpAQpq3g5Y",
+      "title": "US SENATE PASSES BILL TO KEEP GOVERNMENT OPEN, SENDS IT TO TRUMP",
+      "published": "2026-12-13T02:16:29Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -168,14 +176,6 @@
       "video_id": "0G8FM4xI0A0",
       "title": "TRUMP'S ARCH, D.C. MAKEOVER FUNDED BY TIKTOK SETTLEMENT WITH DOJ",
       "published": "2026-12-08T12:47:14Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "sZM7q_5caY8",
-      "title": "ONE OF LAST WW2 NAVAJO CODE TALKERS DIES",
-      "published": "2026-12-07T21:44:27Z",
       "source": "owner_confirmed_public"
     },
     {

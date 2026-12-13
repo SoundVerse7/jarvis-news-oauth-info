@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T18:02:19Z",
+  "updated_at": "2026-12-13T02:16:43Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "SFpAQpq3g5Y",
+      "title": "US SENATE PASSES BILL TO KEEP GOVERNMENT OPEN, SENDS IT TO TRUMP",
+      "published": "2026-12-13T02:16:29Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "1z17dLzrA18",
       "title": "Trump Says He and Eisenkot ‘on Same Wavelength’",
       "published": "2026-12-02T16:42:28Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "ouqTHrWHJfU",
-      "title": "Record 1.5 Million Displaced in Haiti",
-      "published": "2026-12-01T23:31:36Z",
       "source": "owner_confirmed_public"
     }
   ]
