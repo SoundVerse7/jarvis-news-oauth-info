@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:08:07Z",
+  "updated_at": "2026-12-13T14:24:53Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-13T09:08:07Z"
+      "last_success_at": "2026-12-13T14:24:53Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-13T09:08:07Z"
+      "last_success_at": "2026-12-13T14:24:53Z"
     }
   ],
   "owner_confirmed_added": 15,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "IyXvMoKEHQM",
+      "title": "COURT RULES HEGSETH CAN'T PUNISH SEN. MARK KELLY FOR VIDEO ABOUT UNLAWFUL ORDERS",
+      "published": "2026-12-13T14:24:30Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -112,7 +119,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "XynN4j0EIAk",
       "title": "JUDGE TO RULE IF LUIGI MANGIONE'S STATE MURDER TRIAL CAN MOVE FORWARD",
-      "published": "2026-12-11T01:57:51Z"
+      "published": "2026-12-11T01:57:54Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -168,14 +176,6 @@
       "video_id": "g64aZOF2t4U",
       "title": "WHAT WE KNOW ABOUT NEW YORK SUBWAY KILLING OF CHEF LIANG JIE CAI",
       "published": "2026-12-08T16:13:11Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "0G8FM4xI0A0",
-      "title": "TRUMP'S ARCH, D.C. MAKEOVER FUNDED BY TIKTOK SETTLEMENT WITH DOJ",
-      "published": "2026-12-08T12:47:14Z",
       "source": "owner_confirmed_public"
     },
     {

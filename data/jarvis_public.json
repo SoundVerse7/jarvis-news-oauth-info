@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T02:16:43Z",
+  "updated_at": "2026-12-13T14:24:53Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "IyXvMoKEHQM",
+      "title": "COURT RULES HEGSETH CAN'T PUNISH SEN. MARK KELLY FOR VIDEO ABOUT UNLAWFUL ORDERS",
+      "published": "2026-12-13T14:24:32Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "f5S1pEyDtxg",
       "title": "Baaja Permitting Bill Speeds Towards Trump's Desk",
       "published": "2026-12-02T19:39:11Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "1z17dLzrA18",
-      "title": "Trump Says He and Eisenkot ‘on Same Wavelength’",
-      "published": "2026-12-02T16:42:28Z",
       "source": "owner_confirmed_public"
     }
   ]
