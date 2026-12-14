@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:45:06Z",
+  "updated_at": "2026-12-14T18:39:29Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-14T15:45:06Z"
+      "last_success_at": "2026-12-14T18:39:29Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-14T15:45:06Z"
+      "last_success_at": "2026-12-14T18:39:29Z"
     }
   ],
-  "owner_confirmed_added": 15,
+  "owner_confirmed_added": 14,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "NQQ8JK15WKw",
+      "title": "EU SANCTIONS IRAN CYBER UNIT OVER FRANCE FRIDGE SABOTAGE",
+      "published": "2026-12-14T18:39:04Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -114,13 +121,6 @@
       "title": "US ENDS TEMPORARY PROTECTED STATUS FOR ELIGIBLE LEBANESE PEOPLE",
       "published": "2026-12-12T01:29:38Z",
       "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "QSee5sSoV70",
-      "title": "TRUMP PREDICTS AOC WILL ‘MOST LIKELY’ BECOME SENATOR",
-      "published": "2026-12-12T01:26:34Z"
     },
     {
       "channel": "news",

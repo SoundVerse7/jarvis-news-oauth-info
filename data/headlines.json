@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-14T15:45:05Z",
+  "updated_at": "2026-12-14T18:39:28Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 18
     },
     {
       "source": "Federal Reserve",
@@ -22,6 +23,38 @@
     }
   ],
   "items": [
+    {
+      "id": "833b62c7f2354e71",
+      "title": "Security Council LIVE: Ukraine under fire",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "2d57c7a5e7b3ce36",
+      "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "f444ed92fdd4ad07",
+      "title": "El Niño threatens more than 2 million children in Burundi",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168996",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "7ae9c8727c1ef636",
+      "title": "Serbia: UN official calls for investigation after deadly blast",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-14T12:00:00Z"
+    },
     {
       "id": "6b98452ac139abe9",
       "title": "Treating malnutrition, one child at a time in central Haiti",
@@ -64,7 +97,7 @@
     },
     {
       "id": "fb2f0cdf528044ba",
-      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+      "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
       "source": "UN News",
       "category": "World",
@@ -138,38 +171,6 @@
       "id": "269f970e20a3ff54",
       "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-10T12:00:00Z"
-    },
-    {
-      "id": "b50ff7230f2ad1f7",
-      "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-10T12:00:00Z"
-    },
-    {
-      "id": "83c08f9fad7ff077",
-      "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168977",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-10T12:00:00Z"
-    },
-    {
-      "id": "5afdff43bd07faf6",
-      "title": "Security Council LIVE: Afghanistan in the spotlight",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-10T12:00:00Z"
-    },
-    {
-      "id": "ddaba7434a1ce89c",
-      "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168973",
       "source": "UN News",
       "category": "World",
       "published": "2026-12-10T12:00:00Z"

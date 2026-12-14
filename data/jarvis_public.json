@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T15:32:50Z",
+  "updated_at": "2026-12-14T18:39:27Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "NQQ8JK15WKw",
+      "title": "EU SANCTIONS IRAN CYBER UNIT OVER FRANCE FRIDGE SABOTAGE",
+      "published": "2026-12-14T18:39:07Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "jRq9-Uq8NlY",
       "title": "Bernie Sanders Calls AI a National Emergency, Urges Bold Action",
       "published": "2026-12-04T01:39:08Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "1a82qor0IqM",
-      "title": "Rubio Meets NATO Ministers Amid Deepening Divisions",
-      "published": "2026-12-03T20:04:59Z",
       "source": "owner_confirmed_public"
     }
   ]
