@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T02:32:16Z",
+  "updated_at": "2026-12-14T15:32:50Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,52 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-14T02:32:16Z"
+      "last_success_at": "2026-12-14T15:32:50Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-14T02:32:16Z"
+      "last_success_at": "2026-12-14T15:32:50Z"
     }
   ],
-  "owner_confirmed_added": 13,
+  "owner_confirmed_added": 15,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "OVk8_LowgvU",
+      "title": "WHAT DOES ISRAEL'S NEW LEADER MEAN FOR THE US AND TRUMP?",
+      "published": "2026-12-14T14:33:42Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "V5dyvDDORek",
+      "title": "WHO IS ISRAEL’S NEW PRIME MINISTER, GADI EISENKOT?",
+      "published": "2026-12-14T05:56:30Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "jx870hS_bQ0",
+      "title": "WHAT AWAITS EISENKOT IF HE OUSTS NETANYAHU IN ISRAEL",
+      "published": "2026-12-14T05:56:22Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "Nb0PrvOhs9w",
+      "title": "XI LEAVES FOR MIAMI G20 SUMMIT - WHAT WE KNOW",
+      "published": "2026-12-14T05:56:12Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "5KnSRHuUtxM",
+      "title": "US’S VANCE TELLS CEOS THAT ‘ERA OF GLOBALISM IS OVER’",
+      "published": "2026-12-14T05:56:08Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -75,6 +110,14 @@
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "yCdt9wj1AxY",
+      "title": "US ENDS TEMPORARY PROTECTED STATUS FOR ELIGIBLE LEBANESE PEOPLE",
+      "published": "2026-12-12T01:29:38Z",
+      "source": "owner_confirmed_public"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "QSee5sSoV70",
       "title": "TRUMP PREDICTS AOC WILL ‘MOST LIKELY’ BECOME SENATOR",
       "published": "2026-12-12T01:26:34Z"
@@ -82,37 +125,18 @@
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "yCdt9wj1AxY",
-      "title": "US ENDS TEMPORARY PROTECTED STATUS FOR ELIGIBLE LEBANESE PEOPLE",
-      "published": "2026-12-12T01:26:18Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "6GNvLuSPAhg",
       "title": "TRUMP SAYS US WILL EXTEND TRADE TRUCE WITH CHINA",
-      "published": "2026-12-11T16:58:24Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "U4FNgkXmEXg",
-      "title": "TRUMP SIGNS NEW US CRIME ORDERS - WHAT WE KNOW",
-      "published": "2026-12-11T12:41:33Z"
+      "published": "2026-12-11T16:58:26Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "dCfqA9dKbow",
       "title": "IRAN WAR LIVE: RUBIO SAYS ECONOMIC PRESSURE AGAINST IRAN WILL CONTINUE",
-      "published": "2026-12-11T12:41:18Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "8V9oW21Jq68",
-      "title": "GENDER-BASED VIOLENCE SURGES ACROSS CRISES WORLDWIDE",
-      "published": "2026-12-11T05:56:58Z"
+      "published": "2026-12-11T12:51:53Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -152,30 +176,6 @@
       "video_id": "W_NmHORfaIE",
       "title": "BESSENT AND CLAYTON ANNOUNCE NEW SANCTIONS AGAINST 'ILLICIT SHIPPING FACILITATORS' HELPING IRAN",
       "published": "2026-12-09T16:04:45Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "ibNMPkabB3Q",
-      "title": "WHITE HOUSE COMMUNICATIONS DIRECTOR STEVEN CHEUNG TO STEP DOWN",
-      "published": "2026-12-09T12:42:59Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "wIg9caQKeUI",
-      "title": "SUPREME COURT TO HEAR FIGHT OVER ARIZONA VOTING LAWS",
-      "published": "2026-12-08T23:04:02Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "g64aZOF2t4U",
-      "title": "WHAT WE KNOW ABOUT NEW YORK SUBWAY KILLING OF CHEF LIANG JIE CAI",
-      "published": "2026-12-08T16:13:11Z",
       "source": "owner_confirmed_public"
     },
     {

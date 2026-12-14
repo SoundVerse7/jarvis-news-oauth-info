@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T02:32:15Z",
+  "updated_at": "2026-12-14T15:32:50Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "OVk8_LowgvU",
+      "title": "WHAT DOES ISRAEL'S NEW LEADER MEAN FOR THE US AND TRUMP?",
+      "published": "2026-12-14T14:33:44Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "1a82qor0IqM",
       "title": "Rubio Meets NATO Ministers Amid Deepening Divisions",
       "published": "2026-12-03T20:04:59Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "04inXtjk_Lc",
-      "title": "Billionaire Investor Warren Buffett Dies at 96",
-      "published": "2026-12-03T16:51:26Z",
       "source": "owner_confirmed_public"
     }
   ]
