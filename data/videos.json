@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:02:09Z",
+  "updated_at": "2026-12-14T02:32:16Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-14T01:02:09Z"
+      "last_success_at": "2026-12-14T02:32:16Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-14T01:02:09Z"
+      "last_success_at": "2026-12-14T02:32:16Z"
     }
   ],
-  "owner_confirmed_added": 14,
+  "owner_confirmed_added": 13,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "bEgsgooAH4E",
+      "title": "GANG VIOLENCE NEAR CAPITAL CITY SEES THOUSANDS EVACUATED: WHAT WE KNOW",
+      "published": "2026-12-14T02:31:58Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -106,13 +113,6 @@
       "video_id": "8V9oW21Jq68",
       "title": "GENDER-BASED VIOLENCE SURGES ACROSS CRISES WORLDWIDE",
       "published": "2026-12-11T05:56:58Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "lvrpwiVyOhk",
-      "title": "KASH PATEL TRAVELED TO RUSSIA ON UNANNOUNCED TRIP",
-      "published": "2026-12-11T03:05:17Z"
     },
     {
       "channel": "news",

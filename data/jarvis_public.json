@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T18:29:35Z",
+  "updated_at": "2026-12-14T02:32:15Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "bEgsgooAH4E",
+      "title": "GANG VIOLENCE NEAR CAPITAL CITY SEES THOUSANDS EVACUATED: WHAT WE KNOW",
+      "published": "2026-12-14T02:32:02Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "04inXtjk_Lc",
       "title": "Billionaire Investor Warren Buffett Dies at 96",
       "published": "2026-12-03T16:51:26Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "UWMV_6dv6Xw",
-      "title": "Southern California Braces for Flash Flooding, Mudslides",
-      "published": "2026-12-03T02:00:57Z",
       "source": "owner_confirmed_public"
     }
   ]
