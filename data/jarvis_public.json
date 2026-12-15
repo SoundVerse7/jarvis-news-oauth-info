@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T18:39:27Z",
+  "updated_at": "2026-12-15T02:36:33Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "QjfbN9VfM84",
+      "title": "WHITE HOUSE TO HOLD 'HEARING' ON CHARGES AGAINST LISA COOK",
+      "published": "2026-12-15T02:36:19Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "f8gp_jpgPCo",
       "title": "Rubio Warns Russia War Could Spread Beyond Ukraine",
       "published": "2026-12-04T17:32:48Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "jRq9-Uq8NlY",
-      "title": "Bernie Sanders Calls AI a National Emergency, Urges Bold Action",
-      "published": "2026-12-04T01:39:08Z",
       "source": "owner_confirmed_public"
     }
   ]

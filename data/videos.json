@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T18:39:29Z",
+  "updated_at": "2026-12-15T02:36:34Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-14T18:39:29Z"
+      "last_success_at": "2026-12-15T02:36:34Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-14T18:39:29Z"
+      "last_success_at": "2026-12-15T02:36:34Z"
     }
   ],
   "owner_confirmed_added": 14,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "QjfbN9VfM84",
+      "title": "WHITE HOUSE TO HOLD 'HEARING' ON CHARGES AGAINST LISA COOK",
+      "published": "2026-12-15T02:36:16Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -112,7 +119,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "3NtAOvf3974",
       "title": "TRUMP PREDICTS ISRAELI FOREIGN RELATIONS TO IMPROVE UNDER EISENKOT",
-      "published": "2026-12-12T14:29:54Z"
+      "published": "2026-12-12T14:29:57Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -168,14 +176,6 @@
       "video_id": "l8C345AAObo",
       "title": "AN ECONOMIC ‘RECKONING’? US TREASURY’S BESSENT ANNOUNCES NEW IRAN SANCTIONS",
       "published": "2026-12-10T00:32:46Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "W_NmHORfaIE",
-      "title": "BESSENT AND CLAYTON ANNOUNCE NEW SANCTIONS AGAINST 'ILLICIT SHIPPING FACILITATORS' HELPING IRAN",
-      "published": "2026-12-09T16:04:45Z",
       "source": "owner_confirmed_public"
     },
     {
