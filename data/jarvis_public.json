@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T12:22:55Z",
+  "updated_at": "2026-12-15T15:40:48Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "iVHydFLXX1Q",
+      "title": "IS THE WORLD STILL ON THE MENU FOR TRUMP AT THE G20",
+      "published": "2026-12-15T15:40:35Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "k-blog1TqLg",
       "title": "Watch Live: Trump Defends His Foreign Policy Legacy at Reagan National Defense Forum",
       "published": "2026-12-05T12:58:33Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "JrtFrwM_hvY",
-      "title": "Thousands of Families Battle Floodwaters",
-      "published": "2026-12-04T20:51:26Z",
       "source": "owner_confirmed_public"
     }
   ]

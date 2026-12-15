@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:44:55Z",
+  "updated_at": "2026-12-15T15:40:49Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-15T12:44:55Z"
+      "last_success_at": "2026-12-15T15:40:49Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-15T12:44:55Z"
+      "last_success_at": "2026-12-15T15:40:49Z"
     }
   ],
   "owner_confirmed_added": 16,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "iVHydFLXX1Q",
+      "title": "IS THE WORLD STILL ON THE MENU FOR TRUMP AT THE G20",
+      "published": "2026-12-15T15:40:32Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -112,7 +119,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "KItqGYW08bM",
       "title": "XI LEAVES FOR MIAMI G20 SUMMIT, WHILE TRUMP SAYS PUTIN WILL JOIN VIA ZOOM",
-      "published": "2026-12-13T18:19:19Z"
+      "published": "2026-12-13T18:19:22Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -168,14 +176,6 @@
       "video_id": "dCfqA9dKbow",
       "title": "IRAN WAR LIVE: RUBIO SAYS ECONOMIC PRESSURE AGAINST IRAN WILL CONTINUE",
       "published": "2026-12-11T12:51:53Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "XynN4j0EIAk",
-      "title": "JUDGE TO RULE IF LUIGI MANGIONE'S STATE MURDER TRIAL CAN MOVE FORWARD",
-      "published": "2026-12-11T01:57:54Z",
       "source": "owner_confirmed_public"
     },
     {
