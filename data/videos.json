@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T02:36:34Z",
+  "updated_at": "2026-12-15T12:22:56Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,38 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-15T02:36:34Z"
+      "last_success_at": "2026-12-15T12:22:56Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-15T02:36:34Z"
+      "last_success_at": "2026-12-15T12:22:56Z"
     }
   ],
-  "owner_confirmed_added": 14,
+  "owner_confirmed_added": 16,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "3f1Hvyrx66A",
+      "title": "TRUMP MUSES ABOUT DAUGHTER IVANKA AS UN AMBASSADOR. SHE SAYS NO",
+      "published": "2026-12-15T12:22:34Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "YVvphrtCWT4",
+      "title": "ALL EYES ARE ON TRUMP AND XI AT THE MIAMI G20 SUMMIT",
+      "published": "2026-12-15T04:41:05Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "3ISNpD7YIUI",
+      "title": "WHAT TRUMP WANTS FROM THE G20 SUMMIT - WHAT WE KNOW",
+      "published": "2026-12-15T04:41:00Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -98,21 +119,24 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "IyXvMoKEHQM",
       "title": "COURT RULES HEGSETH CAN'T PUNISH SEN. MARK KELLY FOR VIDEO ABOUT UNLAWFUL ORDERS",
-      "published": "2026-12-13T14:24:30Z"
+      "published": "2026-12-13T14:24:32Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "SFpAQpq3g5Y",
       "title": "US SENATE PASSES BILL TO KEEP GOVERNMENT OPEN, SENDS IT TO TRUMP",
-      "published": "2026-12-13T02:16:26Z"
+      "published": "2026-12-13T02:16:29Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "Rm5CPETd2cI",
       "title": "DATA BREACH HITS EUROPEAN AIRLINES INCLUDING RYANAIR, WIZZ AIR",
-      "published": "2026-12-12T18:02:01Z"
+      "published": "2026-12-12T18:02:04Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -152,30 +176,6 @@
       "video_id": "XynN4j0EIAk",
       "title": "JUDGE TO RULE IF LUIGI MANGIONE'S STATE MURDER TRIAL CAN MOVE FORWARD",
       "published": "2026-12-11T01:57:54Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "gijqIj4cx7A",
-      "title": "MODI HEADS TO EUROPE, CANADA FOR MEGA TRADE DEALS UNDER TRUMP TARIFF SHADOW",
-      "published": "2026-12-10T16:24:48Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "7dnjlmzRzF0",
-      "title": "CANADA’S SPECIAL ELECTIONS GIVE CARNEY A BOOST – AND A WARNING",
-      "published": "2026-12-10T14:36:48Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "l8C345AAObo",
-      "title": "AN ECONOMIC ‘RECKONING’? US TREASURY’S BESSENT ANNOUNCES NEW IRAN SANCTIONS",
-      "published": "2026-12-10T00:32:46Z",
       "source": "owner_confirmed_public"
     },
     {

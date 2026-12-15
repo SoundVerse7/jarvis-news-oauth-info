@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T02:36:33Z",
+  "updated_at": "2026-12-15T12:22:55Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "3f1Hvyrx66A",
+      "title": "TRUMP MUSES ABOUT DAUGHTER IVANKA AS UN AMBASSADOR. SHE SAYS NO",
+      "published": "2026-12-15T12:22:37Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "JrtFrwM_hvY",
       "title": "Thousands of Families Battle Floodwaters",
       "published": "2026-12-04T20:51:26Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "f8gp_jpgPCo",
-      "title": "Rubio Warns Russia War Could Spread Beyond Ukraine",
-      "published": "2026-12-04T17:32:48Z",
       "source": "owner_confirmed_public"
     }
   ]
