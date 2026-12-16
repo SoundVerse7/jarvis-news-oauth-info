@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:40:49Z",
+  "updated_at": "2026-12-16T06:37:10Z",
   "channels": [
     {
       "key": "original",
@@ -17,14 +17,14 @@
   "status": [
     {
       "channel": "original",
-      "status": "ok",
+      "status": "unavailable",
       "videos": 12,
       "last_success_at": "2026-12-15T15:40:49Z"
     },
     {
       "channel": "news",
-      "status": "ok",
-      "videos": 12,
+      "status": "unavailable",
+      "videos": 20,
       "last_success_at": "2026-12-15T15:40:49Z"
     }
   ],
