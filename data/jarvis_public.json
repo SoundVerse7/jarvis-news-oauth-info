@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T15:40:48Z",
+  "updated_at": "2026-12-16T09:57:25Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "s13zWGCEfQk",
+      "title": "UKRAINE: RUSSIAN AIRSTRIKES DAMAGE HOMES AND SCHOOL IN ZAPORIZHZHIA",
+      "published": "2026-12-16T09:56:59Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "pOTByLpxZtQ",
       "title": "Trump Names Mike Waltz as White House Press Secretary",
       "published": "2026-12-05T20:20:02Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "k-blog1TqLg",
-      "title": "Watch Live: Trump Defends His Foreign Policy Legacy at Reagan National Defense Forum",
-      "published": "2026-12-05T12:58:33Z",
       "source": "owner_confirmed_public"
     }
   ]

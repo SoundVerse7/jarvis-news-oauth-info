@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-16T06:37:10Z",
+  "updated_at": "2026-12-16T09:57:25Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 18
     },
     {
       "source": "Federal Reserve",
@@ -69,6 +70,62 @@
       "source": "Bank of Canada",
       "category": "Economy",
       "published": "2026-12-15T14:20:03Z"
+    },
+    {
+      "id": "acb6d0e14e6555d7",
+      "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "74b883f08ac20fd1",
+      "title": "Cuba facing its ‘most difficult year’ in decades",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "ac61fc3b964f904f",
+      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "135e3a25ab16d8ae",
+      "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "621b8cdb9aee7b57",
+      "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "73df3d77721bfb49",
+      "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "41b93b574cd2e2a2",
+      "title": "Child homicide rates in Latin America and Caribbean triple global average",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-15T12:00:00Z"
     },
     {
       "id": "7a07c2137cbaf1b2",
@@ -151,68 +208,12 @@
       "published": "2026-12-12T12:00:00Z"
     },
     {
-      "id": "fb38fcd8510a602e",
-      "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-12T12:00:00Z"
-    },
-    {
       "id": "0a82cc59f42bc87c",
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
       "source": "Federal Reserve",
       "category": "Economy",
       "published": "2026-12-11T16:00:00Z"
-    },
-    {
-      "id": "3f9fdac87208f379",
-      "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168992",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-11T12:00:00Z"
-    },
-    {
-      "id": "fb2f0cdf528044ba",
-      "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-11T12:00:00Z"
-    },
-    {
-      "id": "a0c75272eb797c7a",
-      "title": "Security Council LIVE: Syria’s fragile progress",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-11T12:00:00Z"
-    },
-    {
-      "id": "cb65f4108a61a1db",
-      "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-11T12:00:00Z"
-    },
-    {
-      "id": "064ab63be2b67b5e",
-      "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-11T12:00:00Z"
-    },
-    {
-      "id": "b3cfed40c2152945",
-      "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-11T12:00:00Z"
     },
     {
       "id": "9ce4ebd9066d7f81",

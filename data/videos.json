@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:37:10Z",
+  "updated_at": "2026-12-16T09:57:26Z",
   "channels": [
     {
       "key": "original",
@@ -17,19 +17,26 @@
   "status": [
     {
       "channel": "original",
-      "status": "unavailable",
+      "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-15T15:40:49Z"
+      "last_success_at": "2026-12-16T09:57:26Z"
     },
     {
       "channel": "news",
-      "status": "unavailable",
-      "videos": 20,
-      "last_success_at": "2026-12-15T15:40:49Z"
+      "status": "ok",
+      "videos": 12,
+      "last_success_at": "2026-12-16T09:57:26Z"
     }
   ],
   "owner_confirmed_added": 16,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "s13zWGCEfQk",
+      "title": "UKRAINE: RUSSIAN AIRSTRIKES DAMAGE HOMES AND SCHOOL IN ZAPORIZHZHIA",
+      "published": "2026-12-16T09:44:54Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -112,7 +119,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "bEgsgooAH4E",
       "title": "GANG VIOLENCE NEAR CAPITAL CITY SEES THOUSANDS EVACUATED: WHAT WE KNOW",
-      "published": "2026-12-14T02:31:58Z"
+      "published": "2026-12-14T02:32:02Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -168,14 +176,6 @@
       "video_id": "6GNvLuSPAhg",
       "title": "TRUMP SAYS US WILL EXTEND TRADE TRUCE WITH CHINA",
       "published": "2026-12-11T16:58:26Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "dCfqA9dKbow",
-      "title": "IRAN WAR LIVE: RUBIO SAYS ECONOMIC PRESSURE AGAINST IRAN WILL CONTINUE",
-      "published": "2026-12-11T12:51:53Z",
       "source": "owner_confirmed_public"
     },
     {
