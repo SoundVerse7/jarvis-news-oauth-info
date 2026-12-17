@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T12:39:22Z",
+  "updated_at": "2026-12-17T23:08:32Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "A0hxrpLIH0I",
+      "title": "CONGRESS PASSES AIR SAFETY BILL",
+      "published": "2026-12-17T23:07:48Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "Ti4njdWm4Wg",
       "title": "Trump Renames California Forest After John Wayne",
       "published": "2026-12-06T15:35:54Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "Gv_LofRFylk",
-      "title": "Luigi Mangione's Defense Argues for Sentence No More Than 25 Years",
-      "published": "2026-12-06T12:46:33Z",
       "source": "owner_confirmed_public"
     }
   ]

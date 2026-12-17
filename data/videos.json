@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:50:55Z",
+  "updated_at": "2026-12-17T23:08:33Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-17T22:50:55Z"
+      "last_success_at": "2026-12-17T23:08:33Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-17T22:50:55Z"
+      "last_success_at": "2026-12-17T23:08:33Z"
     }
   ],
-  "owner_confirmed_added": 15,
+  "owner_confirmed_added": 14,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "A0hxrpLIH0I",
+      "title": "CONGRESS PASSES AIR SAFETY BILL",
+      "published": "2026-12-17T23:07:44Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -106,13 +113,6 @@
       "video_id": "jx870hS_bQ0",
       "title": "WHAT AWAITS EISENKOT IF HE OUSTS NETANYAHU IN ISRAEL",
       "published": "2026-12-14T05:56:22Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "Nb0PrvOhs9w",
-      "title": "XI LEAVES FOR MIAMI G20 SUMMIT - WHAT WE KNOW",
-      "published": "2026-12-14T05:56:12Z"
     },
     {
       "channel": "news",
