@@ -1,15 +1,14 @@
 {
-  "updated_at": "2026-12-17T13:16:23Z",
+  "updated_at": "2026-12-17T18:30:24Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "ok",
-      "recent_headlines": 18
+      "status": "unavailable"
     },
     {
       "source": "Federal Reserve",
       "status": "ok",
-      "recent_headlines": 5
+      "recent_headlines": 7
     },
     {
       "source": "Bank of Canada",
@@ -23,6 +22,30 @@
     }
   ],
   "items": [
+    {
+      "id": "1908d4b44d849fd5",
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "source": "Federal Reserve",
+      "category": "Economy",
+      "published": "2026-12-17T16:00:00Z"
+    },
+    {
+      "id": "716d09a45ee61345",
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "source": "Federal Reserve",
+      "category": "Economy",
+      "published": "2026-12-17T16:00:00Z"
+    },
+    {
+      "id": "abe57cef2fc379aa",
+      "title": "Global seaborne diesel exports recovered in October",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+      "source": "U.S. EIA",
+      "category": "Energy",
+      "published": "2026-12-17T14:00:00Z"
+    },
     {
       "id": "4c2376f5f2762503",
       "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
@@ -286,22 +309,6 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-07T14:00:00Z"
-    },
-    {
-      "id": "f2cef3cdd1efe5a0",
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "source": "Federal Reserve",
-      "category": "Economy",
-      "published": "2026-12-04T21:30:00Z"
-    },
-    {
-      "id": "b5b0bde95d64d312",
-      "title": "Natural gas generation set summer record as renewables gained market share",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
-      "source": "U.S. EIA",
-      "category": "Energy",
-      "published": "2026-12-03T14:00:00Z"
     }
   ]
 }
