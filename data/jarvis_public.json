@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T09:57:25Z",
+  "updated_at": "2026-12-17T12:39:22Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "nxjwLg0il7g",
+      "title": "‘PUTIN WANTS TO MAKE A DEAL,’ TRUMP SAYS - WHAT WE KNOW",
+      "published": "2026-12-17T12:39:05Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "Gv_LofRFylk",
       "title": "Luigi Mangione's Defense Argues for Sentence No More Than 25 Years",
       "published": "2026-12-06T12:46:33Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "pOTByLpxZtQ",
-      "title": "Trump Names Mike Waltz as White House Press Secretary",
-      "published": "2026-12-05T20:20:02Z",
       "source": "owner_confirmed_public"
     }
   ]

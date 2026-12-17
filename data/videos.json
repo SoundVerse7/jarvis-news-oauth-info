@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:01:19Z",
+  "updated_at": "2026-12-17T12:39:22Z",
   "channels": [
     {
       "key": "original",
@@ -17,19 +17,26 @@
   "status": [
     {
       "channel": "original",
-      "status": "unavailable",
+      "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-17T00:12:55Z"
+      "last_success_at": "2026-12-17T12:39:22Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-17T06:01:19Z"
+      "last_success_at": "2026-12-17T12:39:22Z"
     }
   ],
-  "owner_confirmed_added": 16,
+  "owner_confirmed_added": 15,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "nxjwLg0il7g",
+      "title": "‘PUTIN WANTS TO MAKE A DEAL,’ TRUMP SAYS - WHAT WE KNOW",
+      "published": "2026-12-17T12:39:01Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -106,13 +113,6 @@
       "video_id": "Nb0PrvOhs9w",
       "title": "XI LEAVES FOR MIAMI G20 SUMMIT - WHAT WE KNOW",
       "published": "2026-12-14T05:56:12Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "5KnSRHuUtxM",
-      "title": "US’S VANCE TELLS CEOS THAT ‘ERA OF GLOBALISM IS OVER’",
-      "published": "2026-12-14T05:56:08Z"
     },
     {
       "channel": "news",
