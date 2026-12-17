@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:00:34Z",
+  "updated_at": "2026-12-17T00:12:54Z",
   "sources": [
     {
       "source": "UN News",
@@ -23,6 +23,30 @@
     }
   ],
   "items": [
+    {
+      "id": "4c2376f5f2762503",
+      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "ab3066b6ef8b82da",
+      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "67000dbab5e7cf82",
+      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-16T12:00:00Z"
+    },
     {
       "id": "81088eb39cc9d24a",
       "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
@@ -179,30 +203,6 @@
       "id": "0dae9ced4e78e54f",
       "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-14T12:00:00Z"
-    },
-    {
-      "id": "7f8db583f93a7fd0",
-      "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169000",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-14T12:00:00Z"
-    },
-    {
-      "id": "833b62c7f2354e71",
-      "title": "Security Council LIVE: Ukraine under fire",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-14T12:00:00Z"
-    },
-    {
-      "id": "2d57c7a5e7b3ce36",
-      "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
       "source": "UN News",
       "category": "World",
       "published": "2026-12-14T12:00:00Z"
