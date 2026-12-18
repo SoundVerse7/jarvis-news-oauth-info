@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:18:08Z",
+  "updated_at": "2026-12-18T18:45:24Z",
   "sources": [
     {
       "source": "UN News",
@@ -29,6 +29,14 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-18T14:00:00Z"
+    },
+    {
+      "id": "73e7aa1eb780d91c",
+      "title": "Bank of Canada Media Interview – Global National News",
+      "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-global-national-news/",
+      "source": "Bank of Canada",
+      "category": "Economy",
+      "published": "2026-12-18T12:30:30Z"
     },
     {
       "id": "8180dba282188de8",
@@ -269,14 +277,6 @@
       "source": "Bank of Canada",
       "category": "Economy",
       "published": "2026-12-10T14:00:36Z"
-    },
-    {
-      "id": "3546a7374234247b",
-      "title": "Bank of Canada launches the 2027 Fellowship Program",
-      "url": "https://www.bankofcanada.ca/research/engaging-with-the-research-community/fellowship-program/",
-      "source": "Bank of Canada",
-      "category": "Economy",
-      "published": "2026-12-10T10:00:37Z"
     },
     {
       "id": "8855bc9babf29b29",

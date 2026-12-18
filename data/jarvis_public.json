@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T12:26:11Z",
+  "updated_at": "2026-12-18T18:45:24Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "v7A3HakwU3U",
+      "title": "JUDGE CONSIDERS MADURO'S ASK TO THROW OUT CASE OVER SOVEREIGN IMMUNITY",
+      "published": "2026-12-18T18:38:17Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "sZM7q_5caY8",
       "title": "ONE OF LAST WW2 NAVAJO CODE TALKERS DIES",
       "published": "2026-12-07T21:44:27Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "3i4HQuggFrI",
-      "title": "IRAN SAYS WAR WITH U.S. REMAINS VOLATILE - WHAT WE KNOW",
-      "published": "2026-12-07T15:42:24Z",
       "source": "owner_confirmed_public"
     }
   ]
