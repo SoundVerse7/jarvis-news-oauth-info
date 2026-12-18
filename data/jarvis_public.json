@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T23:08:32Z",
+  "updated_at": "2026-12-18T00:42:55Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "JMp5F5Yz9m8",
+      "title": "G20 SUMMIT IN FLORIDA AS TRUMP HOSTS WORLD LEADERS",
+      "published": "2026-12-18T00:29:03Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "yut9SC7IxBo",
       "title": "US Military Attacks LPG Tanker in Gulf of Oman",
       "published": "2026-12-07T12:37:36Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "Ti4njdWm4Wg",
-      "title": "Trump Renames California Forest After John Wayne",
-      "published": "2026-12-06T15:35:54Z",
       "source": "owner_confirmed_public"
     }
   ]
