@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T18:45:24Z",
+  "updated_at": "2026-12-18T23:50:48Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "2qbtB8qr6E0",
+      "title": "RUSSIA AND UKRAINE STAGE LARGEST PRISONER EXCHANGE",
+      "published": "2026-12-18T23:24:05Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "0G8FM4xI0A0",
       "title": "TRUMP'S ARCH, D.C. MAKEOVER FUNDED BY TIKTOK SETTLEMENT WITH DOJ",
       "published": "2026-12-08T12:47:14Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "sZM7q_5caY8",
-      "title": "ONE OF LAST WW2 NAVAJO CODE TALKERS DIES",
-      "published": "2026-12-07T21:44:27Z",
       "source": "owner_confirmed_public"
     }
   ]

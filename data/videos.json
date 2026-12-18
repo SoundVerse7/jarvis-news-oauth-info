@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:11:23Z",
+  "updated_at": "2026-12-18T23:50:49Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-18T21:11:23Z"
+      "last_success_at": "2026-12-18T23:50:49Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-18T21:11:23Z"
+      "last_success_at": "2026-12-18T23:50:49Z"
     }
   ],
   "owner_confirmed_added": 12,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "2qbtB8qr6E0",
+      "title": "RUSSIA AND UKRAINE STAGE LARGEST PRISONER EXCHANGE",
+      "published": "2026-12-18T23:23:59Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -112,7 +119,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "NQQ8JK15WKw",
       "title": "EU SANCTIONS IRAN CYBER UNIT OVER FRANCE FRIDGE SABOTAGE",
-      "published": "2026-12-14T18:39:04Z"
+      "published": "2026-12-14T18:39:07Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -168,14 +176,6 @@
       "video_id": "3NtAOvf3974",
       "title": "TRUMP PREDICTS ISRAELI FOREIGN RELATIONS TO IMPROVE UNDER EISENKOT",
       "published": "2026-12-12T14:29:57Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "yCdt9wj1AxY",
-      "title": "US ENDS TEMPORARY PROTECTED STATUS FOR ELIGIBLE LEBANESE PEOPLE",
-      "published": "2026-12-12T01:29:38Z",
       "source": "owner_confirmed_public"
     },
     {
