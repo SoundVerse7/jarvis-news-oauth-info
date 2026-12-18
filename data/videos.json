@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:43:44Z",
+  "updated_at": "2026-12-18T12:26:12Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-18T09:43:44Z"
+      "last_success_at": "2026-12-18T12:26:12Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-18T09:43:44Z"
+      "last_success_at": "2026-12-18T12:26:12Z"
     }
   ],
-  "owner_confirmed_added": 13,
+  "owner_confirmed_added": 12,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "CBMERAUs8Lw",
+      "title": "HOUSE FAILS TO PASS KEY ANNUAL DEFENSE POLICY BILL",
+      "published": "2026-12-18T12:25:08Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -106,13 +113,6 @@
       "video_id": "OVk8_LowgvU",
       "title": "WHAT DOES ISRAEL'S NEW LEADER MEAN FOR THE US AND TRUMP?",
       "published": "2026-12-14T14:33:42Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "V5dyvDDORek",
-      "title": "WHO IS ISRAEL’S NEW PRIME MINISTER, GADI EISENKOT?",
-      "published": "2026-12-14T05:56:30Z"
     },
     {
       "channel": "news",

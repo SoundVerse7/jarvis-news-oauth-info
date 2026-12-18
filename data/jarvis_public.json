@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T00:42:55Z",
+  "updated_at": "2026-12-18T12:26:11Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "CBMERAUs8Lw",
+      "title": "HOUSE FAILS TO PASS KEY ANNUAL DEFENSE POLICY BILL",
+      "published": "2026-12-18T12:25:14Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "3i4HQuggFrI",
       "title": "IRAN SAYS WAR WITH U.S. REMAINS VOLATILE - WHAT WE KNOW",
       "published": "2026-12-07T15:42:24Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "yut9SC7IxBo",
-      "title": "US Military Attacks LPG Tanker in Gulf of Oman",
-      "published": "2026-12-07T12:37:36Z",
       "source": "owner_confirmed_public"
     }
   ]
