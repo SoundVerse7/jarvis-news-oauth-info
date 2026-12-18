@@ -1,10 +1,9 @@
 {
-  "updated_at": "2026-12-18T12:26:11Z",
+  "updated_at": "2026-12-18T16:18:08Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "ok",
-      "recent_headlines": 18
+      "status": "unavailable"
     },
     {
       "source": "Federal Reserve",
@@ -14,15 +13,23 @@
     {
       "source": "Bank of Canada",
       "status": "ok",
-      "recent_headlines": 10
+      "recent_headlines": 9
     },
     {
       "source": "U.S. EIA",
       "status": "ok",
-      "recent_headlines": 4
+      "recent_headlines": 5
     }
   ],
   "items": [
+    {
+      "id": "4de82571376093e0",
+      "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
+      "source": "U.S. EIA",
+      "category": "Energy",
+      "published": "2026-12-18T14:00:00Z"
+    },
     {
       "id": "8180dba282188de8",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
