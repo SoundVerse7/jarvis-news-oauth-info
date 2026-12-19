@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T23:50:48Z",
+  "updated_at": "2026-12-19T01:29:31Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "PpdcAjDTckE",
+      "title": "NEW YORK: 15-YEAR-OLD GIRL BAILED IN JACKY LIANG MURDER CASE",
+      "published": "2026-12-19T01:28:49Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "g64aZOF2t4U",
       "title": "WHAT WE KNOW ABOUT NEW YORK SUBWAY KILLING OF CHEF LIANG JIE CAI",
       "published": "2026-12-08T16:13:11Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "0G8FM4xI0A0",
-      "title": "TRUMP'S ARCH, D.C. MAKEOVER FUNDED BY TIKTOK SETTLEMENT WITH DOJ",
-      "published": "2026-12-08T12:47:14Z",
       "source": "owner_confirmed_public"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:35:29Z",
+  "updated_at": "2026-12-19T01:29:32Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-19T00:35:29Z"
+      "last_success_at": "2026-12-19T01:29:32Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-19T00:35:29Z"
+      "last_success_at": "2026-12-19T01:29:32Z"
     }
   ],
   "owner_confirmed_added": 12,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "PpdcAjDTckE",
+      "title": "NEW YORK: 15-YEAR-OLD GIRL BAILED IN JACKY LIANG MURDER CASE",
+      "published": "2026-12-19T01:28:43Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -112,7 +119,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "QjfbN9VfM84",
       "title": "WHITE HOUSE TO HOLD 'HEARING' ON CHARGES AGAINST LISA COOK",
-      "published": "2026-12-15T02:36:16Z"
+      "published": "2026-12-15T02:36:19Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -168,14 +176,6 @@
       "video_id": "Rm5CPETd2cI",
       "title": "DATA BREACH HITS EUROPEAN AIRLINES INCLUDING RYANAIR, WIZZ AIR",
       "published": "2026-12-12T18:02:04Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "3NtAOvf3974",
-      "title": "TRUMP PREDICTS ISRAELI FOREIGN RELATIONS TO IMPROVE UNDER EISENKOT",
-      "published": "2026-12-12T14:29:57Z",
       "source": "owner_confirmed_public"
     },
     {
