@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T01:29:31Z",
+  "updated_at": "2026-12-19T12:39:30Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "ZmuiubuhvU8",
+      "title": "JUDGE DISMISSES CRIMINAL LEAK CASE AGAINST JAMES COMEY",
+      "published": "2026-12-19T12:38:58Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "wIg9caQKeUI",
       "title": "SUPREME COURT TO HEAR FIGHT OVER ARIZONA VOTING LAWS",
       "published": "2026-12-08T23:04:02Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "g64aZOF2t4U",
-      "title": "WHAT WE KNOW ABOUT NEW YORK SUBWAY KILLING OF CHEF LIANG JIE CAI",
-      "published": "2026-12-08T16:13:11Z",
       "source": "owner_confirmed_public"
     }
   ]

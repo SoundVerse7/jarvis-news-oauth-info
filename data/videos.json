@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:21:19Z",
+  "updated_at": "2026-12-19T12:39:31Z",
   "channels": [
     {
       "key": "original",
@@ -17,19 +17,26 @@
   "status": [
     {
       "channel": "original",
-      "status": "unavailable",
+      "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-19T01:29:32Z"
+      "last_success_at": "2026-12-19T12:39:31Z"
     },
     {
       "channel": "news",
-      "status": "unavailable",
-      "videos": 20,
-      "last_success_at": "2026-12-19T01:29:32Z"
+      "status": "ok",
+      "videos": 12,
+      "last_success_at": "2026-12-19T12:39:31Z"
     }
   ],
-  "owner_confirmed_added": 12,
+  "owner_confirmed_added": 11,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "ZmuiubuhvU8",
+      "title": "JUDGE DISMISSES CRIMINAL LEAK CASE AGAINST JAMES COMEY",
+      "published": "2026-12-19T12:38:50Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -106,13 +113,6 @@
       "video_id": "YVvphrtCWT4",
       "title": "ALL EYES ARE ON TRUMP AND XI AT THE MIAMI G20 SUMMIT",
       "published": "2026-12-15T04:41:05Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "3ISNpD7YIUI",
-      "title": "WHAT TRUMP WANTS FROM THE G20 SUMMIT - WHAT WE KNOW",
-      "published": "2026-12-15T04:41:00Z"
     },
     {
       "channel": "news",
