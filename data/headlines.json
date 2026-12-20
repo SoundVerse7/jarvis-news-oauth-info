@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-19T22:13:46Z",
+  "updated_at": "2026-12-20T01:05:14Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 18
     },
     {
       "source": "Federal Reserve",
@@ -23,6 +24,14 @@
   ],
   "items": [
     {
+      "id": "2d8f7da674f803c0",
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-19T12:00:00Z"
+    },
+    {
       "id": "4de82571376093e0",
       "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
@@ -37,6 +46,22 @@
       "source": "Bank of Canada",
       "category": "Economy",
       "published": "2026-12-18T12:30:30Z"
+    },
+    {
+      "id": "5a0c8db2918e0297",
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-18T12:00:00Z"
+    },
+    {
+      "id": "ac1441337f9b4730",
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-18T12:00:00Z"
     },
     {
       "id": "5d8773b6f354516d",
@@ -175,22 +200,6 @@
       "published": "2026-12-16T12:00:00Z"
     },
     {
-      "id": "9db4b87f50d017a2",
-      "title": "Ukraine: War and cold forced nearly 4 million to flee",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-16T12:00:00Z"
-    },
-    {
-      "id": "b0d5f310335afbdd",
-      "title": "Bhutan certified malaria-free by WHO",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-16T12:00:00Z"
-    },
-    {
       "id": "5d1bdaa7c28d6374",
       "title": "Bank of Canada Media Interview – The Globe and Mail",
       "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/",
@@ -237,14 +246,6 @@
       "source": "Bank of Canada",
       "category": "Economy",
       "published": "2026-12-15T14:20:03Z"
-    },
-    {
-      "id": "acb6d0e14e6555d7",
-      "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-15T12:00:00Z"
     },
     {
       "id": "7a07c2137cbaf1b2",
