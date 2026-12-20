@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:05:14Z",
+  "updated_at": "2026-12-20T01:28:45Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-20T01:05:14Z"
+      "last_success_at": "2026-12-20T01:28:45Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-20T01:05:14Z"
+      "last_success_at": "2026-12-20T01:28:45Z"
     }
   ],
-  "owner_confirmed_added": 11,
+  "owner_confirmed_added": 10,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "FP5ew42S7BE",
+      "title": "DRONES HIT THREE SHIPS OFF ROMANIA, LEAVING ONE CAPTAIN MISSING",
+      "published": "2026-12-20T01:27:53Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -106,13 +113,6 @@
       "video_id": "3f1Hvyrx66A",
       "title": "TRUMP MUSES ABOUT DAUGHTER IVANKA AS UN AMBASSADOR. SHE SAYS NO",
       "published": "2026-12-15T12:22:34Z"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "YVvphrtCWT4",
-      "title": "ALL EYES ARE ON TRUMP AND XI AT THE MIAMI G20 SUMMIT",
-      "published": "2026-12-15T04:41:05Z"
     },
     {
       "channel": "news",

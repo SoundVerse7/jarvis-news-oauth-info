@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T12:39:30Z",
+  "updated_at": "2026-12-20T01:28:44Z",
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "FP5ew42S7BE",
+      "title": "DRONES HIT THREE SHIPS OFF ROMANIA, LEAVING ONE CAPTAIN MISSING",
+      "published": "2026-12-20T01:28:01Z",
+      "source": "owner_confirmed_public"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -232,14 +240,6 @@
       "video_id": "ibNMPkabB3Q",
       "title": "WHITE HOUSE COMMUNICATIONS DIRECTOR STEVEN CHEUNG TO STEP DOWN",
       "published": "2026-12-09T12:42:59Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "wIg9caQKeUI",
-      "title": "SUPREME COURT TO HEAR FIGHT OVER ARIZONA VOTING LAWS",
-      "published": "2026-12-08T23:04:02Z",
       "source": "owner_confirmed_public"
     }
   ]
