@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:06:14Z",
+  "updated_at": "2026-12-21T19:05:09Z",
   "sources": [
     {
       "source": "UN News",
@@ -23,6 +23,38 @@
     }
   ],
   "items": [
+    {
+      "id": "ef9fd81b1d48ade0",
+      "title": "EU natural gas storage levels are the lowest since 2012",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+      "source": "U.S. EIA",
+      "category": "Energy",
+      "published": "2026-12-21T14:00:00Z"
+    },
+    {
+      "id": "73906b938b0db2ef",
+      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-21T12:00:00Z"
+    },
+    {
+      "id": "64d7d5a0ae635160",
+      "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-21T12:00:00Z"
+    },
+    {
+      "id": "9199ce4f1228fdf5",
+      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-20T12:00:00Z"
+    },
     {
       "id": "eb63773100590c2b",
       "title": "The courage to speak out and defend human rights",
@@ -176,30 +208,6 @@
       "published": "2026-12-16T12:00:00Z"
     },
     {
-      "id": "ab3066b6ef8b82da",
-      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-16T12:00:00Z"
-    },
-    {
-      "id": "67000dbab5e7cf82",
-      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-16T12:00:00Z"
-    },
-    {
-      "id": "81088eb39cc9d24a",
-      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-16T12:00:00Z"
-    },
-    {
       "id": "5d1bdaa7c28d6374",
       "title": "Bank of Canada Media Interview – The Globe and Mail",
       "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/",
@@ -310,14 +318,6 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-08T14:00:00Z"
-    },
-    {
-      "id": "2d697484bcb4b38c",
-      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-      "source": "U.S. EIA",
-      "category": "Energy",
-      "published": "2026-12-07T14:00:00Z"
     }
   ]
 }
