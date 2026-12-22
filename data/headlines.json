@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:05:09Z",
+  "updated_at": "2026-12-22T01:30:08Z",
   "sources": [
     {
       "source": "UN News",
@@ -9,7 +9,7 @@
     {
       "source": "Federal Reserve",
       "status": "ok",
-      "recent_headlines": 7
+      "recent_headlines": 8
     },
     {
       "source": "Bank of Canada",
@@ -24,12 +24,52 @@
   ],
   "items": [
     {
+      "id": "74775371bbd92ef7",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its fin",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "source": "Federal Reserve",
+      "category": "Economy",
+      "published": "2026-12-21T21:00:00Z"
+    },
+    {
       "id": "ef9fd81b1d48ade0",
       "title": "EU natural gas storage levels are the lowest since 2012",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-21T14:00:00Z"
+    },
+    {
+      "id": "d8ec5c5be32024b0",
+      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-21T12:00:00Z"
+    },
+    {
+      "id": "0515d6e253ef346d",
+      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-21T12:00:00Z"
+    },
+    {
+      "id": "55acd0a65e10124a",
+      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-21T12:00:00Z"
+    },
+    {
+      "id": "1bcbfb9876590979",
+      "title": "Famine projected in three areas of South Sudan by March",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-21T12:00:00Z"
     },
     {
       "id": "73906b938b0db2ef",
@@ -176,38 +216,6 @@
       "published": "2026-12-17T12:00:00Z"
     },
     {
-      "id": "305b014a51f165e5",
-      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-17T12:00:00Z"
-    },
-    {
-      "id": "d55e40db1f4287c4",
-      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-17T12:00:00Z"
-    },
-    {
-      "id": "2f71deafdbee7b14",
-      "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-17T12:00:00Z"
-    },
-    {
-      "id": "4c2376f5f2762503",
-      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-16T12:00:00Z"
-    },
-    {
       "id": "5d1bdaa7c28d6374",
       "title": "Bank of Canada Media Interview – The Globe and Mail",
       "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/",
@@ -291,14 +299,6 @@
       "id": "8855bc9babf29b29",
       "title": "Federal Reserve issues FOMC statement",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "source": "Federal Reserve",
-      "category": "Economy",
-      "published": "2026-12-09T19:00:00Z"
-    },
-    {
-      "id": "0d24312979791744",
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "source": "Federal Reserve",
       "category": "Economy",
       "published": "2026-12-09T19:00:00Z"
