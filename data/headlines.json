@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:00:19Z",
+  "updated_at": "2026-12-22T16:52:48Z",
   "sources": [
     {
       "source": "UN News",
@@ -19,10 +19,26 @@
     {
       "source": "U.S. EIA",
       "status": "ok",
-      "recent_headlines": 5
+      "recent_headlines": 4
     }
   ],
   "items": [
+    {
+      "id": "faf236ef1307f39f",
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-22T12:00:00Z"
+    },
+    {
+      "id": "dace3ac227274a53",
+      "title": "As super El Niño peaks, impact will last through 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-22T12:00:00Z"
+    },
     {
       "id": "74775371bbd92ef7",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its fin",
@@ -168,14 +184,6 @@
       "published": "2026-12-18T12:00:00Z"
     },
     {
-      "id": "70cf16eec59c9fba",
-      "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-18T12:00:00Z"
-    },
-    {
       "id": "8180dba282188de8",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
@@ -206,14 +214,6 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-17T14:00:00Z"
-    },
-    {
-      "id": "06cf6a408a3989f7",
-      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-17T12:00:00Z"
     },
     {
       "id": "5d1bdaa7c28d6374",
@@ -310,14 +310,6 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-09T14:00:00Z"
-    },
-    {
-      "id": "0249256a52f8ec54",
-      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
-      "source": "U.S. EIA",
-      "category": "Energy",
-      "published": "2026-12-08T14:00:00Z"
     }
   ]
 }
