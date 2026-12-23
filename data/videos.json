@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:29:03Z",
+  "updated_at": "2026-12-23T10:14:32Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,31 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-23T02:29:03Z"
+      "last_success_at": "2026-12-23T10:14:32Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-23T02:29:03Z"
+      "last_success_at": "2026-12-23T10:14:32Z"
     }
   ],
-  "owner_confirmed_added": 11,
+  "owner_confirmed_added": 13,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "RZ24YXvktsw",
+      "title": "Why You Hate What You See in Others",
+      "published": "2026-12-23T07:59:35Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "Kl2DsOLcvgo",
+      "title": "Why Some People Make You Furious",
+      "published": "2026-12-23T07:59:27Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -105,14 +119,16 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "s13zWGCEfQk",
       "title": "UKRAINE: RUSSIAN AIRSTRIKES DAMAGE HOMES AND SCHOOL IN ZAPORIZHZHIA",
-      "published": "2026-12-16T09:44:54Z"
+      "published": "2026-12-16T09:56:59Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "iVHydFLXX1Q",
       "title": "IS THE WORLD STILL ON THE MENU FOR TRUMP AT THE G20",
-      "published": "2026-12-15T15:40:32Z"
+      "published": "2026-12-15T15:40:35Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -160,22 +176,6 @@
       "video_id": "KItqGYW08bM",
       "title": "XI LEAVES FOR MIAMI G20 SUMMIT, WHILE TRUMP SAYS PUTIN WILL JOIN VIA ZOOM",
       "published": "2026-12-13T18:19:22Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "IyXvMoKEHQM",
-      "title": "COURT RULES HEGSETH CAN'T PUNISH SEN. MARK KELLY FOR VIDEO ABOUT UNLAWFUL ORDERS",
-      "published": "2026-12-13T14:24:32Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "SFpAQpq3g5Y",
-      "title": "US SENATE PASSES BILL TO KEEP GOVERNMENT OPEN, SENDS IT TO TRUMP",
-      "published": "2026-12-13T02:16:29Z",
       "source": "owner_confirmed_public"
     },
     {
