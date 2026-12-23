@@ -1,15 +1,14 @@
 {
-  "updated_at": "2026-12-23T17:25:57Z",
+  "updated_at": "2026-12-23T23:04:38Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "ok",
-      "recent_headlines": 18
+      "status": "unavailable"
     },
     {
       "source": "Federal Reserve",
       "status": "ok",
-      "recent_headlines": 8
+      "recent_headlines": 6
     },
     {
       "source": "Bank of Canada",
