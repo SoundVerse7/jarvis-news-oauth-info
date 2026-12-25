@@ -1,15 +1,14 @@
 {
-  "updated_at": "2026-12-25T13:59:45Z",
+  "updated_at": "2026-12-25T19:54:14Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "ok",
-      "recent_headlines": 18
+      "status": "unavailable"
     },
     {
       "source": "Federal Reserve",
       "status": "ok",
-      "recent_headlines": 5
+      "recent_headlines": 4
     },
     {
       "source": "Bank of Canada",
@@ -278,14 +277,6 @@
       "source": "Bank of Canada",
       "category": "Economy",
       "published": "2026-12-14T15:30:13Z"
-    },
-    {
-      "id": "0a82cc59f42bc87c",
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "source": "Federal Reserve",
-      "category": "Economy",
-      "published": "2026-12-11T16:00:00Z"
     }
   ]
 }
