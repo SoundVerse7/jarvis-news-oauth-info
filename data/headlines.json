@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-27T16:17:32Z",
+  "updated_at": "2026-12-27T21:27:54Z",
   "sources": [
     {
       "source": "UN News",
-      "status": "unavailable"
+      "status": "ok",
+      "recent_headlines": 18
     },
     {
       "source": "Federal Reserve",
@@ -22,6 +23,22 @@
     }
   ],
   "items": [
+    {
+      "id": "39f30394846bd6be",
+      "title": "Escalating violence forces thousands to flee in Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-27T12:00:00Z"
+    },
+    {
+      "id": "c4454eaa5fbcad90",
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-27T12:00:00Z"
+    },
     {
       "id": "53f96dcce6220392",
       "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
@@ -141,22 +158,6 @@
       "source": "UN News",
       "category": "World",
       "published": "2026-12-23T12:00:00Z"
-    },
-    {
-      "id": "c2a8822ca274c389",
-      "title": "UN80: What’s changed, what’s next and why UN reform matters",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169052",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-22T12:00:00Z"
-    },
-    {
-      "id": "5ac4cc25fd3dfcc2",
-      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-22T12:00:00Z"
     },
     {
       "id": "74775371bbd92ef7",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:17:33Z",
+  "updated_at": "2026-12-27T21:27:55Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,31 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-27T16:17:33Z"
+      "last_success_at": "2026-12-27T21:27:55Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-27T16:17:33Z"
+      "last_success_at": "2026-12-27T21:27:55Z"
     }
   ],
-  "owner_confirmed_added": 13,
+  "owner_confirmed_added": 15,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "wnhtvBsOivQ",
+      "title": "The Kursk Wasn't Under Attack",
+      "published": "2026-12-27T20:49:35Z"
+    },
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "M1VRpZZ6UgI",
+      "title": "The Kursk Wasn't Under Attack | human cost",
+      "published": "2026-12-27T20:49:31Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -105,14 +119,16 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "A0hxrpLIH0I",
       "title": "CONGRESS PASSES AIR SAFETY BILL",
-      "published": "2026-12-17T23:07:44Z"
+      "published": "2026-12-17T23:07:48Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "nxjwLg0il7g",
       "title": "‘PUTIN WANTS TO MAKE A DEAL,’ TRUMP SAYS - WHAT WE KNOW",
-      "published": "2026-12-17T12:39:01Z"
+      "published": "2026-12-17T12:39:05Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -160,22 +176,6 @@
       "video_id": "OVk8_LowgvU",
       "title": "WHAT DOES ISRAEL'S NEW LEADER MEAN FOR THE US AND TRUMP?",
       "published": "2026-12-14T14:33:44Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "bEgsgooAH4E",
-      "title": "GANG VIOLENCE NEAR CAPITAL CITY SEES THOUSANDS EVACUATED: WHAT WE KNOW",
-      "published": "2026-12-14T02:32:02Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "KItqGYW08bM",
-      "title": "XI LEAVES FOR MIAMI G20 SUMMIT, WHILE TRUMP SAYS PUTIN WILL JOIN VIA ZOOM",
-      "published": "2026-12-13T18:19:22Z",
       "source": "owner_confirmed_public"
     },
     {
