@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:39:53Z",
+  "updated_at": "2026-12-29T20:49:04Z",
   "sources": [
     {
       "source": "UN News",
@@ -8,20 +8,36 @@
     {
       "source": "Federal Reserve",
       "status": "ok",
-      "recent_headlines": 4
+      "recent_headlines": 5
     },
     {
       "source": "Bank of Canada",
       "status": "ok",
-      "recent_headlines": 8
+      "recent_headlines": 2
     },
     {
       "source": "U.S. EIA",
       "status": "ok",
-      "recent_headlines": 3
+      "recent_headlines": 4
     }
   ],
   "items": [
+    {
+      "id": "3bbc8e24ac684060",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "source": "Federal Reserve",
+      "category": "Economy",
+      "published": "2026-12-29T19:00:00Z"
+    },
+    {
+      "id": "db6e17340b34ef24",
+      "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+      "source": "U.S. EIA",
+      "category": "Energy",
+      "published": "2026-12-29T14:00:00Z"
+    },
     {
       "id": "e40245bf563f79da",
       "title": "Afghanistan faces deepening humanitarian crisis in 2027",
@@ -221,54 +237,6 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-17T14:00:00Z"
-    },
-    {
-      "id": "5d1bdaa7c28d6374",
-      "title": "Bank of Canada Media Interview – The Globe and Mail",
-      "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/",
-      "source": "Bank of Canada",
-      "category": "Economy",
-      "published": "2026-12-15T17:00:42Z"
-    },
-    {
-      "id": "11e3bd754260126b",
-      "title": "Media Availability: Greater Vancouver Board of Trade",
-      "url": "https://www.bankofcanada.ca/multimedia/media-availability-greater-vancouver-board-trade-2026-12-15/",
-      "source": "Bank of Canada",
-      "category": "Economy",
-      "published": "2026-12-15T16:00:09Z"
-    },
-    {
-      "id": "34c21e95d3cd8d20",
-      "title": "Speech: Greater Vancouver Board of Trade",
-      "url": "https://www.bankofcanada.ca/multimedia/speech-greater-vancouver-board-of-trade-2026-12-15/",
-      "source": "Bank of Canada",
-      "category": "Economy",
-      "published": "2026-12-15T14:35:23Z"
-    },
-    {
-      "id": "0d80d37900e8a7a8",
-      "title": "Speech by Tiff Macklem, Governor of the Bank of Canada",
-      "url": "https://www.bankofcanada.ca/2026/12/2026-12-speech-tiff-macklem-governor-bank-canada-2026-12-15/",
-      "source": "Bank of Canada",
-      "category": "Economy",
-      "published": "2026-12-15T14:35:15Z"
-    },
-    {
-      "id": "f81d9fdbe75040b9",
-      "title": "AI brings new risks to financial stability",
-      "url": "https://www.bankofcanada.ca/2026/12/ai-brings-new-risks-to-financial-stability/",
-      "source": "Bank of Canada",
-      "category": "Economy",
-      "published": "2026-12-15T14:20:46Z"
-    },
-    {
-      "id": "c641392449bffb63",
-      "title": "Financial stability in the age of AI",
-      "url": "https://www.bankofcanada.ca/2026/12/financial-stability-in-the-age-of-ai/",
-      "source": "Bank of Canada",
-      "category": "Economy",
-      "published": "2026-12-15T14:20:03Z"
     }
   ]
 }
