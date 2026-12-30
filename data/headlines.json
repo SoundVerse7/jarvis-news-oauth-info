@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:42:08Z",
+  "updated_at": "2026-12-30T23:41:04Z",
   "sources": [
     {
       "source": "UN News",
@@ -9,7 +9,7 @@
     {
       "source": "Federal Reserve",
       "status": "ok",
-      "recent_headlines": 5
+      "recent_headlines": 6
     },
     {
       "source": "Bank of Canada",
@@ -23,6 +23,14 @@
     }
   ],
   "items": [
+    {
+      "id": "8fae97a2f64f62a7",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "source": "Federal Reserve",
+      "category": "Economy",
+      "published": "2026-12-30T19:00:00Z"
+    },
     {
       "id": "375275beb3611e02",
       "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
