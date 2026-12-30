@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:25:14Z",
+  "updated_at": "2026-12-30T17:42:08Z",
   "sources": [
     {
       "source": "UN News",
@@ -19,10 +19,42 @@
     {
       "source": "U.S. EIA",
       "status": "ok",
-      "recent_headlines": 4
+      "recent_headlines": 5
     }
   ],
   "items": [
+    {
+      "id": "375275beb3611e02",
+      "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+      "source": "U.S. EIA",
+      "category": "Energy",
+      "published": "2026-12-30T14:00:00Z"
+    },
+    {
+      "id": "47aa49cbd5026fc7",
+      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-30T12:00:00Z"
+    },
+    {
+      "id": "0057ef84423c92ef",
+      "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169089",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-30T12:00:00Z"
+    },
+    {
+      "id": "38b3bde889806717",
+      "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-30T12:00:00Z"
+    },
     {
       "id": "3bbc8e24ac684060",
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
@@ -38,6 +70,14 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-29T14:00:00Z"
+    },
+    {
+      "id": "875877349a0c0e88",
+      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+      "source": "UN News",
+      "category": "World",
+      "published": "2026-12-29T12:00:00Z"
     },
     {
       "id": "784fb157d7e93626",
@@ -134,38 +174,6 @@
       "source": "UN News",
       "category": "World",
       "published": "2026-12-26T12:00:00Z"
-    },
-    {
-      "id": "20b3b4271790364f",
-      "title": "Christmas in Gaza: Wishes of peace and justice for all",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-25T12:00:00Z"
-    },
-    {
-      "id": "77304bc37ae8e4b0",
-      "title": "Yemen: Women forced into roadside births amid funding cuts",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-25T12:00:00Z"
-    },
-    {
-      "id": "bf97a929b28cc83f",
-      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-24T12:00:00Z"
-    },
-    {
-      "id": "dc77bebb82328c29",
-      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-24T12:00:00Z"
     },
     {
       "id": "3b419c5102caeb9d",
