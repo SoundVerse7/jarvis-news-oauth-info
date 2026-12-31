@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:34:59Z",
+  "updated_at": "2026-12-31T15:21:15Z",
   "channels": [
     {
       "key": "original",
@@ -17,19 +17,26 @@
   "status": [
     {
       "channel": "original",
-      "status": "unavailable",
+      "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-30T23:41:05Z"
+      "last_success_at": "2026-12-31T15:21:15Z"
     },
     {
       "channel": "news",
-      "status": "unavailable",
-      "videos": 20,
-      "last_success_at": "2026-12-30T23:41:05Z"
+      "status": "ok",
+      "videos": 12,
+      "last_success_at": "2026-12-31T15:21:15Z"
     }
   ],
-  "owner_confirmed_added": 15,
+  "owner_confirmed_added": 16,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "dsdjC6CLUQI",
+      "title": "Americans Must Prove 80 Hours a Month... Or LOSE Their Medicaid",
+      "published": "2026-12-31T12:03:17Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -70,7 +77,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "FP5ew42S7BE",
       "title": "DRONES HIT THREE SHIPS OFF ROMANIA, LEAVING ONE CAPTAIN MISSING",
-      "published": "2026-12-20T01:27:53Z"
+      "published": "2026-12-20T01:28:01Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -84,7 +92,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "PpdcAjDTckE",
       "title": "NEW YORK: 15-YEAR-OLD GIRL BAILED IN JACKY LIANG MURDER CASE",
-      "published": "2026-12-19T01:28:43Z"
+      "published": "2026-12-19T01:28:49Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -119,8 +128,7 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "A0hxrpLIH0I",
       "title": "CONGRESS PASSES AIR SAFETY BILL",
-      "published": "2026-12-17T23:07:48Z",
-      "source": "owner_confirmed_public"
+      "published": "2026-12-17T23:07:44Z"
     },
     {
       "channel": "news",
@@ -168,14 +176,6 @@
       "video_id": "NQQ8JK15WKw",
       "title": "EU SANCTIONS IRAN CYBER UNIT OVER FRANCE FRIDGE SABOTAGE",
       "published": "2026-12-14T18:39:07Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "OVk8_LowgvU",
-      "title": "WHAT DOES ISRAEL'S NEW LEADER MEAN FOR THE US AND TRUMP?",
-      "published": "2026-12-14T14:33:44Z",
       "source": "owner_confirmed_public"
     },
     {
