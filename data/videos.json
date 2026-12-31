@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:21:15Z",
+  "updated_at": "2026-12-31T21:53:42Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-31T15:21:15Z"
+      "last_success_at": "2026-12-31T21:53:42Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-31T15:21:15Z"
+      "last_success_at": "2026-12-31T21:53:42Z"
     }
   ],
-  "owner_confirmed_added": 16,
+  "owner_confirmed_added": 17,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "OZr_8MsZjPc",
+      "title": "“I Don't Understand That Sentence” — Medicaid's New 80-Hour RULE",
+      "published": "2026-12-31T19:00:35Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -128,7 +135,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "A0hxrpLIH0I",
       "title": "CONGRESS PASSES AIR SAFETY BILL",
-      "published": "2026-12-17T23:07:44Z"
+      "published": "2026-12-17T23:07:48Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -168,14 +176,6 @@
       "video_id": "QjfbN9VfM84",
       "title": "WHITE HOUSE TO HOLD 'HEARING' ON CHARGES AGAINST LISA COOK",
       "published": "2026-12-15T02:36:19Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "NQQ8JK15WKw",
-      "title": "EU SANCTIONS IRAN CYBER UNIT OVER FRANCE FRIDGE SABOTAGE",
-      "published": "2026-12-14T18:39:07Z",
       "source": "owner_confirmed_public"
     },
     {
