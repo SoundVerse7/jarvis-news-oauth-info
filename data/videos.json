@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:53:42Z",
+  "updated_at": "2027-01-01T02:46:53Z",
   "channels": [
     {
       "key": "original",
@@ -19,17 +19,24 @@
       "channel": "original",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-31T21:53:42Z"
+      "last_success_at": "2027-01-01T02:46:53Z"
     },
     {
       "channel": "news",
       "status": "ok",
       "videos": 12,
-      "last_success_at": "2026-12-31T21:53:42Z"
+      "last_success_at": "2027-01-01T02:46:53Z"
     }
   ],
-  "owner_confirmed_added": 17,
+  "owner_confirmed_added": 18,
   "items": [
+    {
+      "channel": "news",
+      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
+      "video_id": "xKlCeobSSic",
+      "title": "“I Did My Hours the Real Way” — Medicaid's New 80-Hour RULE",
+      "published": "2026-12-31T22:00:22Z"
+    },
     {
       "channel": "news",
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
@@ -128,7 +135,8 @@
       "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
       "video_id": "JMp5F5Yz9m8",
       "title": "G20 SUMMIT IN FLORIDA AS TRUMP HOSTS WORLD LEADERS",
-      "published": "2026-12-18T00:28:58Z"
+      "published": "2026-12-18T00:29:03Z",
+      "source": "owner_confirmed_public"
     },
     {
       "channel": "news",
@@ -168,14 +176,6 @@
       "video_id": "3f1Hvyrx66A",
       "title": "TRUMP MUSES ABOUT DAUGHTER IVANKA AS UN AMBASSADOR. SHE SAYS NO",
       "published": "2026-12-15T12:22:37Z",
-      "source": "owner_confirmed_public"
-    },
-    {
-      "channel": "news",
-      "channel_name": "PUBLIC MIND REPORT - WORLD NEWS",
-      "video_id": "QjfbN9VfM84",
-      "title": "WHITE HOUSE TO HOLD 'HEARING' ON CHARGES AGAINST LISA COOK",
-      "published": "2026-12-15T02:36:19Z",
       "source": "owner_confirmed_public"
     },
     {
