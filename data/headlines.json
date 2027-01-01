@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:14:06Z",
+  "updated_at": "2027-01-01T18:54:24Z",
   "sources": [
     {
       "source": "UN News",
@@ -14,12 +14,12 @@
     {
       "source": "Bank of Canada",
       "status": "ok",
-      "recent_headlines": 2
+      "recent_headlines": 1
     },
     {
       "source": "U.S. EIA",
       "status": "ok",
-      "recent_headlines": 4
+      "recent_headlines": 3
     }
   ],
   "items": [
@@ -206,22 +206,6 @@
       "source": "U.S. EIA",
       "category": "Energy",
       "published": "2026-12-21T14:00:00Z"
-    },
-    {
-      "id": "4de82571376093e0",
-      "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
-      "source": "U.S. EIA",
-      "category": "Energy",
-      "published": "2026-12-18T14:00:00Z"
-    },
-    {
-      "id": "73e7aa1eb780d91c",
-      "title": "Bank of Canada Media Interview – Global National News",
-      "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-global-national-news/",
-      "source": "Bank of Canada",
-      "category": "Economy",
-      "published": "2026-12-18T12:30:30Z"
     }
   ]
 }
