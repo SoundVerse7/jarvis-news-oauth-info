@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:54:24Z",
+  "updated_at": "2027-01-02T00:45:42Z",
   "sources": [
     {
       "source": "UN News",
@@ -23,6 +23,14 @@
     }
   ],
   "items": [
+    {
+      "id": "fdfdde4bb5def5c4",
+      "title": "The tour guides who open the UN’s doors to the world",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+      "source": "UN News",
+      "category": "World",
+      "published": "2027-01-01T12:00:00Z"
+    },
     {
       "id": "8bf1f959fbb5748d",
       "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
@@ -171,14 +179,6 @@
       "id": "fcaf9561ccac355f",
       "title": "US military attack on Cuba violates international law says UN chief",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
-      "source": "UN News",
-      "category": "World",
-      "published": "2026-12-28T12:00:00Z"
-    },
-    {
-      "id": "6389182d7b71c600",
-      "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169080",
       "source": "UN News",
       "category": "World",
       "published": "2026-12-28T12:00:00Z"
